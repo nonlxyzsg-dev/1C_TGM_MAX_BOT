@@ -1,0 +1,777 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.ПоиграйСоМнойИгры" id="8c731dc6-d65e-4b1d-ab86-2d03987939df" configVersion="76482f94f41b2a418cdb7f04f2a1df0d00000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойИгры.Form.ФормаСписка" id="0379583e-2bcb-43e4-a1cc-527ef13dd2a2" configVersion="5d40729c2f9b184382118794fc8b171d00000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойИгры.Form.ФормаСписка.Form" id="0379583e-2bcb-43e4-a1cc-527ef13dd2a2.0" configVersion="f2a1a22aad7ad0448bb69b3d90f7375e00000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойИгры.Form.ФормаЭлемента" id="9f638746-2ffc-4f31-8b2f-f9a5286d7064" configVersion="b24184caa3e2a74080059db76cc9ecb200000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойИгры.Form.ФормаЭлемента.Form" id="9f638746-2ffc-4f31-8b2f-f9a5286d7064.0" configVersion="0dbf95f4a6316841ba0f08e4717aa12a00000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойКомнаты" id="798afd81-f3ea-4e31-8e25-435100b9e59b" configVersion="6ad3ec76df3f704386dac1539c9b2c5600000000">
+			<Metadata name="Catalog.ПоиграйСоМнойКомнаты.TabularSection.Игроки.Attribute.Игрок" id="2dd1aecb-4b23-4dd9-958f-dc5fb3c8d967"/>
+			<Metadata name="Catalog.ПоиграйСоМнойКомнаты.TabularSection.Игроки" id="5b686765-5b4c-49fa-8486-916ab5bde4c7"/>
+			<Metadata name="Catalog.ПоиграйСоМнойКомнаты.Attribute.Игра" id="c131fa67-1ffd-4b16-a3ad-c453fd0b9441"/>
+			<Metadata name="Catalog.ПоиграйСоМнойКомнаты.Attribute.КодКомнаты" id="f26d7405-0620-4561-bde0-135c8267e79c"/>
+		</Metadata>
+		<Metadata name="Catalog.ПоиграйСоМнойКомнаты.Form.ФормаВыбора" id="9129e7c7-6795-4348-b4c3-e9ee964c7513" configVersion="8b7b40492ebe3248b25eb9bf5fafb67f00000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойКомнаты.Form.ФормаВыбора.Form" id="9129e7c7-6795-4348-b4c3-e9ee964c7513.0" configVersion="329a57ad7642c541a15af74b7af1325d00000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойКомнаты.Form.ФормаСписка" id="49ca86b0-311e-497e-baa9-a1c7a0bb8181" configVersion="7509d8b4819f914ab7a04448bc6ea5fe00000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойКомнаты.Form.ФормаСписка.Form" id="49ca86b0-311e-497e-baa9-a1c7a0bb8181.0" configVersion="a2c02fb368c28f409d410d2b029c4e0b00000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойКомнаты.Form.ФормаЭлемента" id="a35234de-3c1d-451c-a005-d27e60558da9" configVersion="2b2e67ab69411444963b5a9f5cb7f35400000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойКомнаты.Form.ФормаЭлемента.Form" id="a35234de-3c1d-451c-a005-d27e60558da9.0" configVersion="a5bed08b66a4a045a82fec9a4b659b8400000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойРежимыИгры" id="efa00ffe-1b65-4d1f-9d9d-bef4e5a16b02" configVersion="7086cdd3b403c74ab9e6c896a9c8524400000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойРежимыИгры.Form.ФормаВыбора" id="19fdc4e4-5c45-45ad-afe1-78631195a13e" configVersion="5f8829cccf639f45ba3c80d6c738623d00000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойРежимыИгры.Form.ФормаВыбора.Form" id="19fdc4e4-5c45-45ad-afe1-78631195a13e.0" configVersion="4317b7178d48be41812e2c8af2ad098000000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойРежимыИгры.Form.ФормаСписка" id="e04f2d43-9f56-4829-868b-185cd509fc30" configVersion="14435066723ae24198f4aa8aeb46768100000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойРежимыИгры.Form.ФормаСписка.Form" id="e04f2d43-9f56-4829-868b-185cd509fc30.0" configVersion="0d460c94bba71141b545e25cfcc8325400000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойРежимыИгры.Form.ФормаЭлемента" id="b933b197-bca0-43d2-851d-52d9c09e840b" configVersion="2fcfe04ddd9bb244a736dfd03103f74c00000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойРежимыИгры.Form.ФормаЭлемента.Form" id="b933b197-bca0-43d2-851d-52d9c09e840b.0" configVersion="57938a7e137e194ca6d52ec469ee30e500000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойТипСобытия" id="8dbde4a2-2684-4c84-b820-d4162be24382" configVersion="c8635ccf84f9e84695ee7637c63eb73b00000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойТипСобытия.Form.ФормаСписка" id="123bc08e-e7bc-4b11-a533-35b969d46f36" configVersion="5a0d267b9943f147a8c167a935dbb21700000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойТипСобытия.Form.ФормаСписка.Form" id="123bc08e-e7bc-4b11-a533-35b969d46f36.0" configVersion="8038486a4a529049b816085202a4450500000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойТипСобытия.Form.ФормаЭлемента" id="f18f8c39-8f90-4f3e-871c-51d4e6281664" configVersion="2a783a2e88706c4ba07b27e41b2ab96d00000000"/>
+		<Metadata name="Catalog.ПоиграйСоМнойТипСобытия.Form.ФормаЭлемента.Form" id="f18f8c39-8f90-4f3e-871c-51d4e6281664.0" configVersion="6618279c5d396d46b1c26fbd58f1fca400000000"/>
+		<Metadata name="Catalog.ТелеграмБоты" id="c6f4c648-d9d0-4325-9045-4c1971cd58e1" configVersion="e5ec6b83eaa3e744bfec494e9f406e9600000000">
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.ВебхукАдрес" id="0ad8f96a-23b5-4fcb-9b0d-12534d109484"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.АдресАпи" id="0d92fe8e-195e-4ed3-98d9-79e93e35b16e"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.ВебхукIPАдрес" id="18fbb185-e669-4970-86a2-bcce6cbd12a7"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.Комментарий" id="1b524a97-d9cb-42a6-8e9e-e48bcce93a9e"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.НастройкаПрокси" id="1cafea27-7ac2-4380-a5b1-c93ec0be92e5"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.Отладка" id="5fcb044b-fb08-4de7-8f85-d110094f2067"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.Используется" id="68ba9cc9-5421-4df0-b8e3-178d1d59e4f1"/>
+			<Metadata name="Catalog.ТелеграмБоты.TabularSection.СпециальныеОбработки.Attribute.Используется" id="6b7fdc4c-bf65-48c3-8a22-3aaf03a94426"/>
+			<Metadata name="Catalog.ТелеграмБоты.TabularSection.СпециальныеОбработки.Attribute.Условие" id="80ecc294-49b1-42ef-834a-80c1e481520e"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.Ид" id="81e0bb42-edd2-4e7e-984c-f59bd6792955"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.ТаймаутСоединения" id="8656a815-8207-4432-b691-a6bd6a0786e7"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.Таймаут" id="94ee8bb2-4c70-4c26-996d-a8efd7295ae8"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.ОграниченныйДоступ" id="9672dbdd-e316-4728-9e36-5969e6ff3dce"/>
+			<Metadata name="Catalog.ТелеграмБоты.TabularSection.СпециальныеОбработки.Attribute.Обработка" id="99c49ea1-7e8e-43b1-9291-5f8eebb955d1"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.ДобавлятьВСервисы" id="9f5ec46a-ea15-4106-8af5-7177d731c926"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.ХранитьЖурналДней" id="a85fe041-377b-4cc0-ad0d-916a601e8d18"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.ЧатПриОтладке" id="a89192fc-c2e0-4b89-ad9a-84ecc50424d8"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.ИспользуетсяСамозаверенныйСертификат" id="ba53f643-46a4-4e79-b75e-3d31104f6cdb"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.СамозаверенныйСертификат" id="bab6350a-1434-4726-a8b0-3130c661f999"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.ИспользуетсяПрокси" id="dee5c1d6-22ab-4ac9-9182-164f0ec89f8c"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.ВебхукКлюч" id="e5c4a2dd-e36c-4af4-af6a-528a12720012"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.Токен" id="f065eca4-d7c3-4179-9524-85533a92454f"/>
+			<Metadata name="Catalog.ТелеграмБоты.TabularSection.СпециальныеОбработки" id="fa597903-6bd2-440e-b236-dc9f6cc72441"/>
+			<Metadata name="Catalog.ТелеграмБоты.Attribute.СпособСвязи" id="fc9952f3-e96a-4dc6-9245-72444f80b0f9"/>
+		</Metadata>
+		<Metadata name="Catalog.ТелеграмБоты.Form.ФормаВыбора" id="5d20d933-2471-4d2c-9203-95cd3f7e7e38" configVersion="79448d1832391c4abd1191dc06fdd27d00000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Form.ФормаВыбора.Form" id="5d20d933-2471-4d2c-9203-95cd3f7e7e38.0" configVersion="3a86034a00d9c849a346604c2d99457900000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Form.ФормаСозданияРегламентногоЗадания" id="fb6dee2e-256b-438a-b35a-63ffb6b785ab" configVersion="17b03eb54b55b54fa78ba413bacf29b800000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Form.ФормаСозданияРегламентногоЗадания.Form" id="fb6dee2e-256b-438a-b35a-63ffb6b785ab.0" configVersion="44de8a403e311b49a69f04dfc432d40000000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Form.ФормаСообщения" id="f178af1c-e949-42bd-bd23-809f8e72bd39" configVersion="f72f608eb7ee3d449053db562893fb7900000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Form.ФормаСообщения.Form" id="f178af1c-e949-42bd-bd23-809f8e72bd39.0" configVersion="e90c208b277f154ba42f56df9e2029e000000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Form.ФормаСписка" id="685280bc-83a3-4ac3-bcef-72c91a071662" configVersion="32ea3179c3ffdd4082033fdfa082a44c00000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Form.ФормаСписка.Form" id="685280bc-83a3-4ac3-bcef-72c91a071662.0" configVersion="c34c817a7920da4e8f721839d2c5e71a00000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Form.ФормаЭлемента" id="7b50a868-b080-4391-bbcb-d4678be88374" configVersion="0b589ad61ffe8c44a302c73ba516e36000000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Form.ФормаЭлемента.Form" id="7b50a868-b080-4391-bbcb-d4678be88374.0" configVersion="c014f484dd3cbf4f83e97f7289c0f4e000000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Help" id="c6f4c648-d9d0-4325-9045-4c1971cd58e1.1" configVersion="f271d4362469fc4c9cb9cb9439599ad100000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.ManagerModule" id="c6f4c648-d9d0-4325-9045-4c1971cd58e1.3" configVersion="fb0bc5d6b188794fb54042d7dcfb63c500000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.ObjectModule" id="c6f4c648-d9d0-4325-9045-4c1971cd58e1.0" configVersion="169a1e2f2f66664283f8cdc2b600399300000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Template.МакетGet" id="0ad87795-047b-48a7-ac39-bd06f36f33dd" configVersion="9d7bdf7f60f5f54287f17b5b9849249600000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Template.МакетGet.Template" id="0ad87795-047b-48a7-ac39-bd06f36f33dd.0" configVersion="bdda8a6ea3b41e4c90fb3722960e9dfc00000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Template.НеЗагруженыПервоначальныеДанные" id="03074c8d-1bca-40bd-892d-6cf579ff3bbc" configVersion="ddc59e55a7b69a4da7528580e258db0300000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Template.НеЗагруженыПервоначальныеДанные.Template" id="03074c8d-1bca-40bd-892d-6cf579ff3bbc.0" configVersion="0d4aaba7c899f0489e66edddc057cc2000000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Template.СостояниеБота" id="58f67113-ad48-4ecc-a8a5-a4a4896ae8a0" configVersion="6749d8191362544cadbecd3ed68e86c600000000"/>
+		<Metadata name="Catalog.ТелеграмБоты.Template.СостояниеБота.Template" id="58f67113-ad48-4ecc-a8a5-a4a4896ae8a0.0" configVersion="eb74f0ab5874e54ab5c79c5cc6652fed00000000"/>
+		<Metadata name="Catalog.ТелеграмКлавиатуры" id="a28d080c-a110-4960-91af-bcb6111b0176" configVersion="fb3528db11a6e14ab1b11826976e816600000000">
+			<Metadata name="Catalog.ТелеграмКлавиатуры.TabularSection.Кнопки.Attribute.ЗапроситьКонтакт" id="14ae8a82-3efc-4aee-9569-ca3e617efc7d"/>
+			<Metadata name="Catalog.ТелеграмКлавиатуры.Attribute.Программная" id="29931cb0-24b0-4d12-96ea-e1c562f35aff"/>
+			<Metadata name="Catalog.ТелеграмКлавиатуры.Attribute.СкрыватьПослеИспользования" id="353bab4c-c55a-484b-a23d-01f15fc7b0b2"/>
+			<Metadata name="Catalog.ТелеграмКлавиатуры.Attribute.КодКлавиатуры" id="3676eb24-ec87-44c4-b937-884da7cfd130"/>
+			<Metadata name="Catalog.ТелеграмКлавиатуры.TabularSection.Кнопки.Attribute.ЗапроситьМестоположение" id="623b6628-f087-41a0-aa8f-f1ece484b032"/>
+			<Metadata name="Catalog.ТелеграмКлавиатуры.TabularSection.Кнопки.Attribute.ДанныеОтправки" id="7d9c8ba1-4ee0-4c70-8b21-aa0e1c2803fc"/>
+			<Metadata name="Catalog.ТелеграмКлавиатуры.TabularSection.Кнопки.Attribute.URL" id="85f93d75-bea2-47cb-9e8a-d470e14fa7be"/>
+			<Metadata name="Catalog.ТелеграмКлавиатуры.Attribute.Вид" id="910aac38-772b-4a5e-92b8-da328413fa42"/>
+			<Metadata name="Catalog.ТелеграмКлавиатуры.TabularSection.Кнопки.Attribute.Текст" id="cb20bd8c-8a5a-45da-ae99-e82f61d2b975"/>
+			<Metadata name="Catalog.ТелеграмКлавиатуры.TabularSection.Кнопки.Attribute.Строка" id="d84ea5a1-d1fb-4ef7-b3db-e16c0f4b3a72"/>
+			<Metadata name="Catalog.ТелеграмКлавиатуры.Attribute.Комментарий" id="dfe7db13-a141-4b82-87f4-47c9d1e25de5"/>
+			<Metadata name="Catalog.ТелеграмКлавиатуры.TabularSection.Кнопки" id="e6495a91-cdd6-4f58-ada3-41a1468582a8"/>
+			<Metadata name="Catalog.ТелеграмКлавиатуры.Attribute.Авторазмер" id="eaeab256-b997-45cb-bb26-d9cf531c0db7"/>
+		</Metadata>
+		<Metadata name="Catalog.ТелеграмКлавиатуры.Form.КодКлавиатуры" id="386ed7a9-f319-4bda-adc0-20ec7a7317f3" configVersion="f51c3e96eb09a84fb2285671e7ea973100000000"/>
+		<Metadata name="Catalog.ТелеграмКлавиатуры.Form.КодКлавиатуры.Form" id="386ed7a9-f319-4bda-adc0-20ec7a7317f3.0" configVersion="a5d35a02b9519e4fbcaf63ff3695a58800000000"/>
+		<Metadata name="Catalog.ТелеграмКлавиатуры.Form.ФормаГруппы" id="bc8fb2cb-e2a1-4bf2-8996-aa56e6ea95f7" configVersion="0cf8d07e36ea6b43aa7fc51de44d4a0700000000"/>
+		<Metadata name="Catalog.ТелеграмКлавиатуры.Form.ФормаГруппы.Form" id="bc8fb2cb-e2a1-4bf2-8996-aa56e6ea95f7.0" configVersion="20cb05a4e4958c4493d7c838a79a050c00000000"/>
+		<Metadata name="Catalog.ТелеграмКлавиатуры.Form.ФормаСписка" id="171d5505-c1c7-4feb-b9b0-3f0c1019f8a5" configVersion="277da27681bec842bf3140e4f1ac90ba00000000"/>
+		<Metadata name="Catalog.ТелеграмКлавиатуры.Form.ФормаСписка.Form" id="171d5505-c1c7-4feb-b9b0-3f0c1019f8a5.0" configVersion="9aaf2a5f2a118f41a118f16a61e3d58800000000"/>
+		<Metadata name="Catalog.ТелеграмКлавиатуры.Form.ФормаЭлемента" id="7bebacc6-0b7f-4642-b587-f67d09fe1897" configVersion="62d10e5987e8a94a9e7b5033ac7fbb0500000000"/>
+		<Metadata name="Catalog.ТелеграмКлавиатуры.Form.ФормаЭлемента.Form" id="7bebacc6-0b7f-4642-b587-f67d09fe1897.0" configVersion="dda39ea9322e1842889f0f445d551ace00000000"/>
+		<Metadata name="Catalog.ТелеграмКлавиатуры.Help" id="a28d080c-a110-4960-91af-bcb6111b0176.1" configVersion="0edf1f6081b74a42a85b0326c1bda97f00000000"/>
+		<Metadata name="Catalog.ТелеграмКлавиатуры.ManagerModule" id="a28d080c-a110-4960-91af-bcb6111b0176.3" configVersion="17b44390c0bd9d4bb2be98498c7fbbbb00000000"/>
+		<Metadata name="Catalog.ТелеграмКлавиатуры.ObjectModule" id="a28d080c-a110-4960-91af-bcb6111b0176.0" configVersion="cdec702795f082469f7aff5ed2a2264d00000000"/>
+		<Metadata name="Catalog.ТелеграмКлавиатуры.Template.КодКлавиатуры" id="f596bc82-2784-4aed-adc5-2d56cbdccab9" configVersion="5274d8031192b7439edb5c0d5bfb129200000000"/>
+		<Metadata name="Catalog.ТелеграмКлавиатуры.Template.КодКлавиатуры.Template" id="f596bc82-2784-4aed-adc5-2d56cbdccab9.0" configVersion="bb92a087fb480f40909b9bd17dad60c000000000"/>
+		<Metadata name="Catalog.ТелеграмКлавиатуры.Template.ПодсказкаПоПараметрам" id="e844ce74-a037-4cb7-b421-feeae04d9624" configVersion="ce7457ff9970154c91b3671b7b5b4cb800000000"/>
+		<Metadata name="Catalog.ТелеграмКлавиатуры.Template.ПодсказкаПоПараметрам.Template" id="e844ce74-a037-4cb7-b421-feeae04d9624.0" configVersion="93216ad8c43ed1429b73fdb196ea615e00000000"/>
+		<Metadata name="Catalog.ТелеграмМетоды" id="208ca97c-94f3-44e6-8724-731f9e9dfee7" configVersion="7d07d87a2af7ed4e8b715ae0e90c99e200000000">
+			<Metadata name="Catalog.ТелеграмМетоды.TabularSection.Параметры.Attribute.URL2" id="17b78aff-c74b-4a31-ba9f-cce26a7ec9f4"/>
+			<Metadata name="Catalog.ТелеграмМетоды.TabularSection.Параметры.Attribute.ОтслеживатьПоКонтрольнойСумме" id="21339903-4222-42c6-af3a-f873bdcbd68b"/>
+			<Metadata name="Catalog.ТелеграмМетоды.Attribute.URL" id="30e5f40b-05a3-4f30-8704-885f2845c08c"/>
+			<Metadata name="Catalog.ТелеграмМетоды.Attribute.Метод" id="37ff8965-de87-43ed-bc16-c0498fdc06d6"/>
+			<Metadata name="Catalog.ТелеграмМетоды.TabularSection.Параметры.Attribute.ДвоичныеДанные" id="52090a09-442b-4cb0-b850-5c3fd159f9cb"/>
+			<Metadata name="Catalog.ТелеграмМетоды.TabularSection.Параметры.Attribute.URL1" id="6188dc1a-712a-4321-b208-aa3038074c67"/>
+			<Metadata name="Catalog.ТелеграмМетоды.TabularSection.Параметры.Attribute.Тип" id="7a41df9c-4894-4917-a1b8-1f59a2fb4153"/>
+			<Metadata name="Catalog.ТелеграмМетоды.TabularSection.Параметры.Attribute.ОбязателенДляПередачи" id="81036465-f049-4f3a-a5ca-fdf9ecf0f78d"/>
+			<Metadata name="Catalog.ТелеграмМетоды.TabularSection.Параметры.Attribute.Параметр" id="846ecddb-7af0-4549-9267-f8fba31caf6b"/>
+			<Metadata name="Catalog.ТелеграмМетоды.TabularSection.Параметры.Attribute.ПараметрОтслеживания" id="862de85b-9b6f-4b48-a743-fc262279edec"/>
+			<Metadata name="Catalog.ТелеграмМетоды.TabularSection.Параметры.Attribute.ЕстьПроцедура" id="9320a391-c4b7-431d-b517-49f3312b00f4"/>
+			<Metadata name="Catalog.ТелеграмМетоды.TabularSection.Параметры" id="9b93dc3c-1f6c-4019-bfd8-345f5fe4cd5c"/>
+			<Metadata name="Catalog.ТелеграмМетоды.Attribute.Описание" id="abda0d4f-0188-4ac7-881f-676807193434"/>
+			<Metadata name="Catalog.ТелеграмМетоды.TabularSection.Параметры.Attribute.ОбязателенДляЗаполнения" id="cce5c7f8-4be0-4647-9216-73b453aeb329"/>
+			<Metadata name="Catalog.ТелеграмМетоды.Attribute.СпособЗапроса" id="cfa4c656-75e5-4df2-9396-b5af43258391"/>
+			<Metadata name="Catalog.ТелеграмМетоды.TabularSection.Параметры.Attribute.Наименование" id="d222cb9a-464b-4318-ab16-a232139b52c5"/>
+			<Metadata name="Catalog.ТелеграмМетоды.Attribute.Комментарий" id="d41a2817-d024-4da8-b82b-3be67c6d9633"/>
+			<Metadata name="Catalog.ТелеграмМетоды.TabularSection.Параметры.Attribute.Описание" id="ecd4cf24-4fa8-4faf-a026-0f3f98bb1e71"/>
+			<Metadata name="Catalog.ТелеграмМетоды.Attribute.ФункцияМетода" id="fce92374-1bab-4be7-ad73-4a02750c454c"/>
+		</Metadata>
+		<Metadata name="Catalog.ТелеграмМетоды.Form.ФормаВыбора" id="cb08f9a3-b8ca-444b-9c6b-129d64415be6" configVersion="bcc2ff991b804b42b501abc612f4e6d200000000"/>
+		<Metadata name="Catalog.ТелеграмМетоды.Form.ФормаВыбора.Form" id="cb08f9a3-b8ca-444b-9c6b-129d64415be6.0" configVersion="2c7aef09b43a124bba2442c70c95e96e00000000"/>
+		<Metadata name="Catalog.ТелеграмМетоды.Form.ФормаВыбораГруппы" id="0cde5b64-0bba-4254-86ce-dd72be49392b" configVersion="4d6592bb0526ab47834d411681a30a8b00000000"/>
+		<Metadata name="Catalog.ТелеграмМетоды.Form.ФормаВыбораГруппы.Form" id="0cde5b64-0bba-4254-86ce-dd72be49392b.0" configVersion="71c5437f5c358e45bd59521c12569a1a00000000"/>
+		<Metadata name="Catalog.ТелеграмМетоды.Form.ФормаГруппы" id="c87b1591-a124-464d-85ad-3eb6cfcf2a7e" configVersion="6779fb012d071445a20b00964b868a2200000000"/>
+		<Metadata name="Catalog.ТелеграмМетоды.Form.ФормаГруппы.Form" id="c87b1591-a124-464d-85ad-3eb6cfcf2a7e.0" configVersion="0b6edf1609902141b8f6712ce5e8696800000000"/>
+		<Metadata name="Catalog.ТелеграмМетоды.Form.ФормаСписка" id="7a677cf1-6105-4419-bf36-be88915a5d9b" configVersion="b65fc72762391d478398e0d889bc64b700000000"/>
+		<Metadata name="Catalog.ТелеграмМетоды.Form.ФормаСписка.Form" id="7a677cf1-6105-4419-bf36-be88915a5d9b.0" configVersion="8b7a516d61bc2e4cba82b4945b09db8300000000"/>
+		<Metadata name="Catalog.ТелеграмМетоды.Form.ФормаЭлемента" id="68fdb4ca-3fb3-4346-9987-34af1cad0a20" configVersion="0ca8620ed15c47459368f054d05fb0a500000000"/>
+		<Metadata name="Catalog.ТелеграмМетоды.Form.ФормаЭлемента.Form" id="68fdb4ca-3fb3-4346-9987-34af1cad0a20.0" configVersion="6ed6b78a25cb1f40853508a73b42d9c000000000"/>
+		<Metadata name="Catalog.ТелеграмМетоды.Help" id="208ca97c-94f3-44e6-8724-731f9e9dfee7.1" configVersion="c1ddc3eacdf05a469110452600a078a300000000"/>
+		<Metadata name="Catalog.ТелеграмМетоды.ObjectModule" id="208ca97c-94f3-44e6-8724-731f9e9dfee7.0" configVersion="2d12e0d95cb31d4f9d7c4cca7b007b0900000000"/>
+		<Metadata name="Catalog.ТелеграмНастройкиПрокси" id="9497ad1b-4da9-4032-98c0-7a216e633b08" configVersion="8f1e67d1f0328d46b9179b789479a66400000000">
+			<Metadata name="Catalog.ТелеграмНастройкиПрокси.Attribute.Порт" id="0e001907-f605-41f5-baa3-a57b40d3d1d3"/>
+			<Metadata name="Catalog.ТелеграмНастройкиПрокси.Attribute.Протокол" id="657ee371-38c9-44a0-9e25-9dbf98bddc1b"/>
+			<Metadata name="Catalog.ТелеграмНастройкиПрокси.Attribute.Пароль" id="658848e3-96eb-4bd0-9cf0-d75abd41ec18"/>
+			<Metadata name="Catalog.ТелеграмНастройкиПрокси.Attribute.Адрес" id="6a2f55a4-0b0f-48e2-993c-301187c08c34"/>
+			<Metadata name="Catalog.ТелеграмНастройкиПрокси.Attribute.Пользователь" id="bd3e7dfc-0bad-415f-b789-741f7fed6aa7"/>
+		</Metadata>
+		<Metadata name="Catalog.ТелеграмНастройкиПрокси.Help" id="9497ad1b-4da9-4032-98c0-7a216e633b08.1" configVersion="2dc32bf4d4d91244b8133ab87dd641c500000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки" id="6412a50d-b190-499a-9fe7-c992fdd0ec43" configVersion="1a361854a190cd478a7e6cf95a562ce400000000">
+			<Metadata name="Catalog.ТелеграмОбработки.Attribute.Используется" id="220f48c7-7f14-4f09-91eb-fdb702451226"/>
+			<Metadata name="Catalog.ТелеграмОбработки.Attribute.Бот" id="527f4fb1-b828-43f2-895b-7c38e8f03c06"/>
+			<Metadata name="Catalog.ТелеграмОбработки.Attribute.КодОбработки" id="bc04672b-8b6a-47a6-93fc-acc0d7a4c050"/>
+			<Metadata name="Catalog.ТелеграмОбработки.Attribute.Комментарий" id="f898a7c8-626f-4201-bd0f-34b661949c92"/>
+		</Metadata>
+		<Metadata name="Catalog.ТелеграмОбработки.Form.ФормаВыбора" id="7841ef98-5a3a-4c0e-b3cf-62140e70482e" configVersion="8e1da33613f72043affca48e845d226500000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Form.ФормаВыбора.Form" id="7841ef98-5a3a-4c0e-b3cf-62140e70482e.0" configVersion="d8961e303aa9d642b140bcfde691210800000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Form.ФормаВыбораГруппы" id="09fd2d70-5926-4e9e-9867-d1ae16817611" configVersion="91cb6871290e6d4bbec8a31ee5e7a37200000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Form.ФормаВыбораГруппы.Form" id="09fd2d70-5926-4e9e-9867-d1ae16817611.0" configVersion="392a3921f45de74e96e0b32f77b8ce2000000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Form.ФормаГруппы" id="4218a757-17f6-4fc0-9d09-9da362babcef" configVersion="8173bbd98e742e44a2a8578973ea578b00000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Form.ФормаГруппы.Form" id="4218a757-17f6-4fc0-9d09-9da362babcef.0" configVersion="99aaa825da7aa84499cd47fed33f90f800000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Form.ФормаПодбораПараметровМетода" id="183bac3c-d30a-48b1-b48f-631e6ee97730" configVersion="105faea24217ce48a109df37b80abf0800000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Form.ФормаПодбораПараметровМетода.Form" id="183bac3c-d30a-48b1-b48f-631e6ee97730.0" configVersion="76e171c732a3d243a19c8f042a0c9f7800000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Form.ФормаСписка" id="6fe61707-1be7-42e4-9c8c-8376f7525bd1" configVersion="1553197f9acc9b4099f790bcec8cd2de00000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Form.ФормаСписка.Form" id="6fe61707-1be7-42e4-9c8c-8376f7525bd1.0" configVersion="dae8433eb6a80444be9f0bd446240ef100000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Form.ФормаЭлемента" id="1bd10512-20a0-49a6-b016-b044472b8187" configVersion="ced4c4a3f08aa4458462c3b6a76b1bc900000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Form.ФормаЭлемента.Form" id="1bd10512-20a0-49a6-b016-b044472b8187.0" configVersion="2d65af363791434b86fbf8a7f9de90db00000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Help" id="6412a50d-b190-499a-9fe7-c992fdd0ec43.1" configVersion="30281aa0ae0c5f4f9d817cda144e182c00000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.ManagerModule" id="6412a50d-b190-499a-9fe7-c992fdd0ec43.3" configVersion="202f46a4bee6134189c72a32e95550ce00000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.ObjectModule" id="6412a50d-b190-499a-9fe7-c992fdd0ec43.0" configVersion="be1fb1084c7c024d8624fabc1b8d1ad700000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Template.ОписаниеHTML" id="5ee1dc13-f798-4d33-88d9-61053fd9d468" configVersion="c4457445c6e2464d8812b48df1181f1800000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Template.ОписаниеHTML.Template" id="5ee1dc13-f798-4d33-88d9-61053fd9d468.0" configVersion="bef010065ee22f42ae74ae3cace469ca00000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Template.ПодсказкаПоПараметрам" id="cd0d2ad3-efab-4641-8d92-1574f32374bd" configVersion="612d36914b8ee5439cae907275df304300000000"/>
+		<Metadata name="Catalog.ТелеграмОбработки.Template.ПодсказкаПоПараметрам.Template" id="cd0d2ad3-efab-4641-8d92-1574f32374bd.0" configVersion="1029623c85c1dc45b63274de8345193700000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы" id="09c93e96-86fc-4274-9f60-c3b9745b4f64" configVersion="13211467066bb14391231f1bf5251f0900000000">
+			<Metadata name="Catalog.ТелеграмСервисы.TabularSection.Боты.Attribute.Бот" id="0bb1f391-88ae-420d-b813-45dd33f64ee4"/>
+			<Metadata name="Catalog.ТелеграмСервисы.TabularSection.Условия" id="18bb5cc0-f111-4b49-b17b-c1858c66babc"/>
+			<Metadata name="Catalog.ТелеграмСервисы.TabularSection.Боты" id="19f683e4-4306-4209-9123-77f022308eac"/>
+			<Metadata name="Catalog.ТелеграмСервисы.TabularSection.Условия.Attribute.ВидСравнения" id="2555b0e4-0b41-4e84-b78d-27aac61d1208"/>
+			<Metadata name="Catalog.ТелеграмСервисы.TabularSection.Условия.Attribute.Условие" id="274af89a-9f33-4a54-a104-ace2de90177b"/>
+			<Metadata name="Catalog.ТелеграмСервисы.Attribute.Используется" id="27a3f6d8-29b3-4e93-86a8-2adaca78faf2"/>
+			<Metadata name="Catalog.ТелеграмСервисы.Attribute.УсловияСтрокой" id="45e399c6-878d-4cd6-8172-c8d8b091f553"/>
+			<Metadata name="Catalog.ТелеграмСервисы.TabularSection.Обработки" id="4a11070c-82a2-4e6d-98ed-36999a3da1a6"/>
+			<Metadata name="Catalog.ТелеграмСервисы.TabularSection.Условия.Attribute.ЛогическаяГруппа" id="5fc86c27-71d7-4ca6-a7b0-6f50f6534484"/>
+			<Metadata name="Catalog.ТелеграмСервисы.TabularSection.Условия.Attribute.Значение" id="6e84a12d-f877-4b61-a936-5c5c646dc3ed"/>
+			<Metadata name="Catalog.ТелеграмСервисы.TabularSection.Обработки.Attribute.Обработка" id="819ceeff-87e7-4113-9c68-5fabf566f49d"/>
+			<Metadata name="Catalog.ТелеграмСервисы.Attribute.Комментарий" id="a63094a6-e5c7-4f63-90bc-17567be55514"/>
+			<Metadata name="Catalog.ТелеграмСервисы.TabularSection.Условия.Attribute.Родитель" id="aaf2fa91-5edc-4fc3-8d1f-3370a6d11e4c"/>
+			<Metadata name="Catalog.ТелеграмСервисы.TabularSection.Условия.Attribute.Код" id="b2cb5dac-519f-41db-b0b0-f024ca8aec9f"/>
+			<Metadata name="Catalog.ТелеграмСервисы.Attribute.БотыСтрокой" id="c759b233-bf0e-4f66-80ae-3be63d158d77"/>
+			<Metadata name="Catalog.ТелеграмСервисы.Attribute.ОбработкиСтрокой" id="d3d54757-35e7-4ddf-8f4e-7473c930f773"/>
+			<Metadata name="Catalog.ТелеграмСервисы.Attribute.Сортировка" id="e71e10f8-f96e-4d8e-9f35-8b99aaeb28f0"/>
+			<Metadata name="Catalog.ТелеграмСервисы.Command.СсылающиесяСервисы" id="e85b3c38-a4d8-4cda-9d9b-db67063bc279"/>
+		</Metadata>
+		<Metadata name="Catalog.ТелеграмСервисы.Command.СсылающиесяСервисы.CommandModule" id="e85b3c38-a4d8-4cda-9d9b-db67063bc279.2" configVersion="aadc50c1266aa642b1d8f814b36e4b7400000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы.Form.СсылающиесяСервисы" id="59ab48cd-95b6-43e4-8a49-d4edf63e9322" configVersion="da9a178de980844fa18924523bf849a900000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы.Form.СсылающиесяСервисы.Form" id="59ab48cd-95b6-43e4-8a49-d4edf63e9322.0" configVersion="fe460344904b36499a042961d3492a5100000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы.Form.ФормаВыбора" id="569f9083-736c-4c72-803d-6eb2680185d8" configVersion="05f1e36377d3294f8fa7d2178011b2b500000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы.Form.ФормаВыбора.Form" id="569f9083-736c-4c72-803d-6eb2680185d8.0" configVersion="33deb498c6deaa4ba41f1e7714460c3b00000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы.Form.ФормаВыбораГруппы" id="c1720124-b867-461c-be76-b624aea96647" configVersion="78b488bfb042794a9b6ab4d1ae5bf46000000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы.Form.ФормаВыбораГруппы.Form" id="c1720124-b867-461c-be76-b624aea96647.0" configVersion="957133136fb73a41afa65f5270a8318200000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы.Form.ФормаГруппы" id="75db1753-827d-4417-9214-09239e2f6319" configVersion="1e8073770e1d7e4b9cb596eb358fcd2d00000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы.Form.ФормаГруппы.Form" id="75db1753-827d-4417-9214-09239e2f6319.0" configVersion="40de36c65fe8504cbbe76f0fda8b115800000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы.Form.ФормаСписка" id="f5098a08-6635-4e71-a78a-85f7e6f58cc5" configVersion="6f899633910fd849ab35d2c7c2f4af4f00000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы.Form.ФормаСписка.Form" id="f5098a08-6635-4e71-a78a-85f7e6f58cc5.0" configVersion="f01936f06ca7344a84934815f64c04e800000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы.Form.ФормаЭлемента" id="28590087-1a86-4360-9845-2d9aeb29e4f5" configVersion="bd52d14d5d960445843ac2821811914500000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы.Form.ФормаЭлемента.Form" id="28590087-1a86-4360-9845-2d9aeb29e4f5.0" configVersion="235c027cac20eb4f9aa3de768a64420b00000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы.Help" id="09c93e96-86fc-4274-9f60-c3b9745b4f64.1" configVersion="6046bf85040c574c81e912bfb6aad03200000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы.ManagerModule" id="09c93e96-86fc-4274-9f60-c3b9745b4f64.3" configVersion="52416d149bdd1a438e8a35e4e97bbbd300000000"/>
+		<Metadata name="Catalog.ТелеграмСервисы.ObjectModule" id="09c93e96-86fc-4274-9f60-c3b9745b4f64.0" configVersion="d3724371341cbd429540976d1777db4000000000"/>
+		<Metadata name="Catalog.ТелеграмФрагменты" id="a08706a3-e89e-44a8-b803-a523865aaad9" configVersion="17405b7219e82442a6cade54aad5821700000000">
+			<Metadata name="Catalog.ТелеграмФрагменты.Attribute.Фрагмент" id="51ec94c4-3719-404f-8902-e4663e58db2e"/>
+			<Metadata name="Catalog.ТелеграмФрагменты.Attribute.Комментарий" id="b8c31f0f-7975-4c64-b51f-57440bab73fa"/>
+		</Metadata>
+		<Metadata name="Catalog.ТелеграмФрагменты.Form.ФормаВыбора" id="fa377c38-7db0-40cd-9156-bf4829cbc51b" configVersion="a315d946d07ce54f9a98daead30c680200000000"/>
+		<Metadata name="Catalog.ТелеграмФрагменты.Form.ФормаВыбора.Form" id="fa377c38-7db0-40cd-9156-bf4829cbc51b.0" configVersion="ef899f5843be2c4496f05784fef87e7b00000000"/>
+		<Metadata name="Catalog.ТелеграмФрагменты.Form.ФормаСписка" id="c054bc07-bf3f-4a9b-92a9-25d3c11a368f" configVersion="111e857b4730494389e2d468f4ad7e5500000000"/>
+		<Metadata name="Catalog.ТелеграмФрагменты.Form.ФормаСписка.Form" id="c054bc07-bf3f-4a9b-92a9-25d3c11a368f.0" configVersion="c63bd96c6ec96c4da757bc01d26fbc1b00000000"/>
+		<Metadata name="Catalog.ТелеграмФрагменты.Form.ФормаЭлемента" id="e44bf6b5-8172-4c57-b621-7b5ee77a5b7c" configVersion="77c92721a2221643957c07433fa315ad00000000"/>
+		<Metadata name="Catalog.ТелеграмФрагменты.Form.ФормаЭлемента.Form" id="e44bf6b5-8172-4c57-b621-7b5ee77a5b7c.0" configVersion="129a8cc6d4d00145b14d2148726dd0ab00000000"/>
+		<Metadata name="Catalog.ТелеграмФрагменты.Help" id="a08706a3-e89e-44a8-b803-a523865aaad9.1" configVersion="25a6d5b702d3c6489eb53ea3c75d068500000000"/>
+		<Metadata name="Catalog.ТелеграмЧатыПользователи" id="48f27f0d-b25f-48cf-bb55-f5d08d58cc2b" configVersion="48907e5f90946b46806f2d0bd6b6d00400000000">
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.Attribute.Автонаименование" id="12573a7e-a301-4960-bfe3-a8b00496e5cc"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.Attribute.пИмя" id="16412ff4-781c-4504-acc7-172b9feb8b60"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.Attribute.Ид" id="164f596f-e8fe-4cd7-bc57-58d7e4622a95"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.Attribute.пИнтернетИмя" id="3a801681-1c2e-463b-b039-1b8c392b35ae"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.Attribute.чФамилия" id="51709c9b-c69e-455b-83f8-b132a9597a8b"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.TabularSection.Параметры.Attribute.Значение" id="56985f8a-e941-4fac-b77e-fbd2f78cbd54"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.TabularSection.Боты.Attribute.Бот" id="90ad0d9a-b5f3-4168-9e5c-e6a41ae8d1bd"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.Attribute.пКодЯзыка" id="980d6e27-7ed8-4a0b-b0d3-548d27e1ab0f"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.Attribute.пЭтоБот" id="9e62d100-9ea6-4af1-9884-7675f9a731fd"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.TabularSection.Параметры.Attribute.Параметр" id="adfde78d-32d7-48b2-9651-b8de59f3bb06"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.TabularSection.Боты" id="b073a0a8-db9f-4e14-a319-12f2fdfaf0dd"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.TabularSection.Параметры" id="c9aa7622-2a3f-49fa-b923-c396cd86ec5a"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.Attribute.чЗаголовок" id="dc6ddb9d-55bf-4ee1-8e50-9673764927ef"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.Attribute.пФамилия" id="de82a9c7-615c-40ad-8dc0-8dea9ee99ca4"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.Attribute.чИнтернетИмя" id="e5a682bb-8883-4a85-80ab-e329da1bb103"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.Attribute.чИмя" id="ead121a0-bc71-41a2-9826-420abf52bce1"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.Attribute.Комментарий" id="f6cbcb27-c4ed-4211-a5ce-6d1121db0175"/>
+			<Metadata name="Catalog.ТелеграмЧатыПользователи.Attribute.чТип" id="f80bce02-dfa3-4d90-9dbc-9916370531b7"/>
+		</Metadata>
+		<Metadata name="Catalog.ТелеграмЧатыПользователи.Form.ФормаВыбора" id="400702d3-98b6-43ee-a66e-cbb1502d0ad6" configVersion="3a05b1dd6183ba448579b245b848ca5d00000000"/>
+		<Metadata name="Catalog.ТелеграмЧатыПользователи.Form.ФормаВыбора.Form" id="400702d3-98b6-43ee-a66e-cbb1502d0ad6.0" configVersion="e8f69648009aca4784fc1cf61f32065d00000000"/>
+		<Metadata name="Catalog.ТелеграмЧатыПользователи.Form.ФормаСписка" id="7c3ae303-bb93-4c43-be1f-16fa5ce23f38" configVersion="bf8a9d509c012a449ac99b5817f9824100000000"/>
+		<Metadata name="Catalog.ТелеграмЧатыПользователи.Form.ФормаСписка.Form" id="7c3ae303-bb93-4c43-be1f-16fa5ce23f38.0" configVersion="bf65765fe0b2ce4a909e5edb0fd0c0a000000000"/>
+		<Metadata name="Catalog.ТелеграмЧатыПользователи.Form.ФормаЭлемента" id="e309e201-02aa-417f-a2de-21370adaab44" configVersion="e2dae4a18097b1469cfa36d68cbd199200000000"/>
+		<Metadata name="Catalog.ТелеграмЧатыПользователи.Form.ФормаЭлемента.Form" id="e309e201-02aa-417f-a2de-21370adaab44.0" configVersion="1297edd21adda2428ed1c7a52cad8d4500000000"/>
+		<Metadata name="Catalog.ТелеграмЧатыПользователи.Help" id="48f27f0d-b25f-48cf-bb55-f5d08d58cc2b.1" configVersion="f5f8ef80a7aa16459f37c02af737143700000000"/>
+		<Metadata name="Catalog.ТелеграмЧатыПользователи.ManagerModule" id="48f27f0d-b25f-48cf-bb55-f5d08d58cc2b.3" configVersion="cff0134108fe08488ffdb124ba6a1b5000000000"/>
+		<Metadata name="Catalog.ТелеграмЧатыПользователи.ObjectModule" id="48f27f0d-b25f-48cf-bb55-f5d08d58cc2b.0" configVersion="f7a51079bd10c74db6659d0bf15adc7c00000000"/>
+		<Metadata name="Catalog.ШахматкаАдминыПроектов" id="adcd11c7-d1be-4714-a57b-3c7054dd861b" configVersion="5bd38bd66a6e0643acf3ac40d12a023500000000">
+			<Metadata name="Catalog.ШахматкаАдминыПроектов.TabularSection.Администраторы.Attribute.НомерДома" id="25a421bd-aaff-4c4b-bdc8-5b74e6d0e965"/>
+			<Metadata name="Catalog.ШахматкаАдминыПроектов.TabularSection.Администраторы.Attribute.ПользовательТелеграм" id="2882689a-baec-4819-b4d2-8949d6a998e5"/>
+			<Metadata name="Catalog.ШахматкаАдминыПроектов.TabularSection.Администраторы.Attribute.Корпус" id="2cad7e26-02f1-497c-b05a-b90d7df4ee62"/>
+			<Metadata name="Catalog.ШахматкаАдминыПроектов.TabularSection.Администраторы" id="356a93dd-12c3-4c00-8543-71329cf839c0"/>
+			<Metadata name="Catalog.ШахматкаАдминыПроектов.TabularSection.Администраторы.Attribute.Улица" id="949bbf9d-6e93-4f56-8bc6-cd95c2a88682"/>
+			<Metadata name="Catalog.ШахматкаАдминыПроектов.TabularSection.Администраторы.Attribute.ТипАдминистратора" id="a2946ba9-e2e0-43a7-bfe4-d8b3b393e5db"/>
+			<Metadata name="Catalog.ШахматкаАдминыПроектов.Attribute.ПроектЖК" id="bfcab561-6f2d-4228-9b6f-f68c31e9f2ac"/>
+			<Metadata name="Catalog.ШахматкаАдминыПроектов.TabularSection.Администраторы.Attribute.НомерОчереди" id="d54052ac-d830-46b8-8bc4-ea229489b654"/>
+		</Metadata>
+		<Metadata name="Catalog.ШахматкаАдминыПроектов.Form.ФормаСписка" id="cd6ac9d1-a0d8-476f-9a69-10bda9e4ac09" configVersion="bd48b7e092895545b389377ff7fdac2d00000000"/>
+		<Metadata name="Catalog.ШахматкаАдминыПроектов.Form.ФормаСписка.Form" id="cd6ac9d1-a0d8-476f-9a69-10bda9e4ac09.0" configVersion="0c4fba7d4ab5904bb06283476475c93100000000"/>
+		<Metadata name="Catalog.ШахматкаАдминыПроектов.Form.ФормаЭлемента" id="75630825-d8f0-4e83-b045-f4d6dba8cb01" configVersion="913fb1116a2ca646b98d87d54e3b7ded00000000"/>
+		<Metadata name="Catalog.ШахматкаАдминыПроектов.Form.ФормаЭлемента.Form" id="75630825-d8f0-4e83-b045-f4d6dba8cb01.0" configVersion="cfd66ef1e12c394db056f3a1545ead4000000000"/>
+		<Metadata name="Catalog.ШахматкаДомаПроектаЖК" id="d21a9329-55da-4e2a-9060-3ac59a495fef" configVersion="c3dbf66734549e43965bc0521a04b8f300000000">
+			<Metadata name="Catalog.ШахматкаДомаПроектаЖК.Attribute.ДомСдан" id="0bdacf93-b95c-469b-8ea3-38ac3abd3acf"/>
+			<Metadata name="Catalog.ШахматкаДомаПроектаЖК.Attribute.Очередь" id="22a9018f-83ce-4754-aea4-7c4d2d624980"/>
+			<Metadata name="Catalog.ШахматкаДомаПроектаЖК.Attribute.КоличествоПодъездов" id="85000cf5-9cf1-4da2-995f-97b96003d749"/>
+			<Metadata name="Catalog.ШахматкаДомаПроектаЖК.Attribute.Улица" id="8adc15a9-7f7f-4f77-aa2d-57c5851ecffb"/>
+		</Metadata>
+		<Metadata name="Catalog.ШахматкаКатегорииОбъявлений" id="a7d44974-7757-4bf4-8581-42d814d67674" configVersion="1c2011db558ce544856ae32dd35f802c00000000">
+			<Metadata name="Catalog.ШахматкаКатегорииОбъявлений.Attribute.Порядок" id="612ebc14-abe2-4e22-bf07-fd75c0070de6"/>
+			<Metadata name="Catalog.ШахматкаКатегорииОбъявлений.Attribute.Хештег" id="f2f72408-2459-4d9e-9a59-53c405c6f9af"/>
+		</Metadata>
+		<Metadata name="Catalog.ШахматкаКатегорииОбъявлений.Form.ФормаСписка" id="e835e340-7ec4-4a2e-9022-5763068db098" configVersion="2faf1157b5e74f4da93e5769b9e09caf00000000"/>
+		<Metadata name="Catalog.ШахматкаКатегорииОбъявлений.Form.ФормаСписка.Form" id="e835e340-7ec4-4a2e-9022-5763068db098.0" configVersion="4f132144f8d3da42930485e6e8ca5eb800000000"/>
+		<Metadata name="Catalog.ШахматкаКатегорииОбъявлений.Form.ФормаЭлемента" id="65d4e397-839a-48e8-afff-42f046967c7b" configVersion="d954a06d4db67441b1129a10782667bb00000000"/>
+		<Metadata name="Catalog.ШахматкаКатегорииОбъявлений.Form.ФормаЭлемента.Form" id="65d4e397-839a-48e8-afff-42f046967c7b.0" configVersion="f7ac26b592790d45bfe7084c7d806a4f00000000"/>
+		<Metadata name="Catalog.ШахматкаКвартиры" id="138d2686-3afe-47ce-9db0-8cb3f2a17898" configVersion="0d740bc48c10b446a2da5499774dccab00000000">
+			<Metadata name="Catalog.ШахматкаКвартиры.Attribute.Очередь" id="0f9c1392-0a91-49a4-8474-d9151262b643"/>
+			<Metadata name="Catalog.ШахматкаКвартиры.TabularSection.Жильцы.Attribute.IDЧатаТелеграм" id="19a1ec95-678e-473d-b0fb-ddd29a1efb48"/>
+			<Metadata name="Catalog.ШахматкаКвартиры.TabularSection.Жильцы" id="19b87c63-03e4-4685-96b1-ee035c1709cf"/>
+			<Metadata name="Catalog.ШахматкаКвартиры.Attribute.Этаж" id="1b3342a6-80e6-4b4f-a973-328e399545da"/>
+			<Metadata name="Catalog.ШахматкаКвартиры.Attribute.Улица" id="20bae5c7-27e6-45c8-a1bd-719c9a2c59fa"/>
+			<Metadata name="Catalog.ШахматкаКвартиры.TabularSection.Жильцы.Attribute.СкрыватьИнфуОЖильце" id="26bea460-4e35-4f05-bf4a-8fabae4f221b"/>
+			<Metadata name="Catalog.ШахматкаКвартиры.Attribute.НомерПодъезда" id="3d7a86a8-e735-4bed-994a-a9d8ca85cc88"/>
+			<Metadata name="Catalog.ШахматкаКвартиры.Attribute.НазваниеПроектаЖК" id="409167d4-2d3e-4517-8b77-934091ec74a7"/>
+			<Metadata name="Catalog.ШахматкаКвартиры.Attribute.НомерКвартиры" id="55548b51-054e-483f-b41a-c97d0c8b48ea"/>
+			<Metadata name="Catalog.ШахматкаКвартиры.Attribute.НомерКорпуса" id="9877939a-3a00-4e09-977d-35cdbe8727a0"/>
+			<Metadata name="Catalog.ШахматкаКвартиры.TabularSection.Жильцы.Attribute.ФИОКакОбращаться" id="aa3fb11d-9308-4e7e-9a1a-84b816744b1f"/>
+			<Metadata name="Catalog.ШахматкаКвартиры.TabularSection.Жильцы.Attribute.ТипЖильца" id="db134344-cce2-4287-bda6-0179a9595d08"/>
+			<Metadata name="Catalog.ШахматкаКвартиры.Attribute.НомерКвартирыНаПлощадке" id="f0b4e165-b2a1-4f6b-8709-4efd239217db"/>
+			<Metadata name="Catalog.ШахматкаКвартиры.Attribute.НомерДома" id="f3141d13-2aaf-452e-9b92-f740e2aefab4"/>
+		</Metadata>
+		<Metadata name="Catalog.ШахматкаКвартиры.Form.ФормаСписка" id="c99bd19e-06cd-44ac-87b8-61ea8f284937" configVersion="a8483982056119469b2afcd579d3532400000000"/>
+		<Metadata name="Catalog.ШахматкаКвартиры.Form.ФормаСписка.Form" id="c99bd19e-06cd-44ac-87b8-61ea8f284937.0" configVersion="462499f4acdeb24c8e3d1137c0ba140f00000000"/>
+		<Metadata name="Catalog.ШахматкаКвартиры.Form.ФормаЭлемента" id="d23df198-2c6e-4a71-bfec-0bc4b9401078" configVersion="f87a2917a49aca4e8d3b3fd4e2052ab500000000"/>
+		<Metadata name="Catalog.ШахматкаКвартиры.Form.ФормаЭлемента.Form" id="d23df198-2c6e-4a71-bfec-0bc4b9401078.0" configVersion="96a42fb0944c24459ee4ab964e42fbfe00000000"/>
+		<Metadata name="Catalog.ШахматкаОбъявления" id="d5f84214-4096-474b-b23d-1867ace7a152" configVersion="eaa38a2ebea2ae4da6b8117219af42ca00000000">
+			<Metadata name="Catalog.ШахматкаОбъявления.Attribute.СтатусОбъявления" id="0bd61e7d-d309-46b4-9b46-7642c3d9ea56"/>
+			<Metadata name="Catalog.ШахматкаОбъявления.Attribute.ДатаПодачиОбъявления" id="0c0c9de2-5b5d-4d2e-9e44-c5b8b2878184"/>
+			<Metadata name="Catalog.ШахматкаОбъявления.Attribute.ТекстОбъявления" id="202a4735-0f43-4b46-bf14-4d126686405f"/>
+			<Metadata name="Catalog.ШахматкаОбъявления.Attribute.ДатаЗакрытияОбъявления" id="22a54c22-a88b-4c79-93ff-8cd1281dcfb0"/>
+			<Metadata name="Catalog.ШахматкаОбъявления.Attribute.АвторОбъявления" id="54a4cede-69f7-44e8-98b6-37debfaa5403"/>
+			<Metadata name="Catalog.ШахматкаОбъявления.Attribute.ТипОбъявления" id="6c363e87-4027-4bbc-ba5c-ff352cd60e8c"/>
+			<Metadata name="Catalog.ШахматкаОбъявления.Attribute.Стоимость" id="72b74a17-7824-46d7-8973-d2e1585ed3f0"/>
+			<Metadata name="Catalog.ШахматкаОбъявления.Attribute.СсылкаНаОбъявВКанале" id="824083bb-a278-4760-956b-03d966f04c24"/>
+			<Metadata name="Catalog.ШахматкаОбъявления.Attribute.ПроектЖК" id="886f3c1c-4e5c-4d36-86bf-005b55cac8cf"/>
+			<Metadata name="Catalog.ШахматкаОбъявления.Attribute.КатегорияОбъявления" id="ae7779b6-a53d-4492-b413-2248fdc47f64"/>
+			<Metadata name="Catalog.ШахматкаОбъявления.Attribute.КонтактДляСвязи" id="b9b6ce67-025e-44d8-9248-72154766946e"/>
+			<Metadata name="Catalog.ШахматкаОбъявления.TabularSection.ПриложенныеФотографии" id="c47524c5-1ad7-4136-8e45-9d18f3a4a9c8"/>
+			<Metadata name="Catalog.ШахматкаОбъявления.TabularSection.ПриложенныеФотографии.Attribute.КодФотографииОбъявления" id="c6c645d8-c5e9-4e7a-a008-85f87e68752b"/>
+			<Metadata name="Catalog.ШахматкаОбъявления.Attribute.ИдСообщенияОбъявления" id="d50c3185-0575-40ab-b034-dfc098133292"/>
+			<Metadata name="Catalog.ШахматкаОбъявления.Attribute.ЗамечанияАдмина" id="d74a69bb-c17c-4b99-9a02-ed7a9cfc572e"/>
+		</Metadata>
+		<Metadata name="Catalog.ШахматкаОбъявления.Form.ФормаСписка" id="3c97de1a-9bd3-4042-b92d-3f0930c3a4a5" configVersion="69b4f8f2d596d94990bc406f2a0395ed00000000"/>
+		<Metadata name="Catalog.ШахматкаОбъявления.Form.ФормаСписка.Form" id="3c97de1a-9bd3-4042-b92d-3f0930c3a4a5.0" configVersion="b36267b239cf2447bf9499bd0e05153600000000"/>
+		<Metadata name="Catalog.ШахматкаОбъявления.Form.ФормаЭлемента" id="6beca63e-273c-4aa5-9270-11ff2da41459" configVersion="b4bb8e67b67e0b46976b23c09a030eda00000000"/>
+		<Metadata name="Catalog.ШахматкаОбъявления.Form.ФормаЭлемента.Form" id="6beca63e-273c-4aa5-9270-11ff2da41459.0" configVersion="9dd61a4aad9ff94789e9567d43fa5af200000000"/>
+		<Metadata name="Catalog.ШахматкаПроектыЖК" id="e34d8593-ac28-4c15-a6bf-46c563e85deb" configVersion="ba3d30862e88b64ab129f822cfa288ae00000000">
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ДомаПроекта.Attribute.Очередь" id="288dda6e-b2b0-4c6c-a4ec-70d5b3d0dd43"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ЧатГруппыПроектаЖК.Attribute.Группа" id="2a344aae-1f72-4e5b-a7e4-0f3017a54807"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ВерификаторыПоДомам.Attribute.НомерДома" id="2b7cfdae-0027-429f-8b33-70197c01a0a3"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ЧатГруппыПроектаЖК.Attribute.БотУведомляетОЗаявке" id="2e6054f4-7d6d-4a84-8ea3-5c0a7ba40c22"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ВерифицированныеУчастники.Attribute.ЖилецЖК" id="2f4d6988-93fa-421e-a1f4-98a4cb50342e"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ВерификаторыПоДомам.Attribute.ПользовательТелеграм" id="32ccc339-6e0c-4b96-91ee-ea35c2ee2527"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ВерификаторыПоДомам.Attribute.Корпус" id="3700ee8d-790e-42d7-bf18-e7e50d67a692"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ВерифицированныеУчастники" id="3e9a070e-7013-4ba5-a7b1-816f48e86b31"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ДомаПроекта.Attribute.НазваниеУлицы" id="3f5622f8-039a-4886-be08-cc995b416c06"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ЧатГруппыПроектаЖК.Attribute.СсылкаНаГруппу" id="4acf94e8-e5df-45fb-87f9-d39dc9940330"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ЧатГруппыПроектаЖК.Attribute.Доступ" id="4fb5cee8-7a1e-4b13-ad30-555c47e9e75c"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ВерификаторыПоДомам.Attribute.Улица" id="50d2388f-6712-42e0-b953-e8df150c1dab"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ВерификаторыПоДомам.Attribute.НомерОчереди" id="59c655ff-c193-4157-92df-5b36f3928510"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ЧатГруппыПроектаЖК.Attribute.БотПодтверждаетЗаявки" id="678e8ecf-a75e-4477-b9ce-7ab2d8d9d7dc"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ВерификаторыПоДомам.Attribute.ТипАдминистратора" id="68ec8955-b4b5-4649-bf0b-1891f4d1838e"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.Attribute.БотМодератор" id="6af94091-2be2-4459-9480-e58849a829c7"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ЧатГруппыПроектаЖК.Attribute.ПриветСообщениТекст" id="73cdd31f-baab-428d-9633-f2ae29b567b0"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ЧатГруппыПроектаЖК.Attribute.ПредставлениеГруппы" id="7bc42a93-5454-403e-aa8d-fb931c27366e"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ДомаПроекта.Attribute.КоличествоПодъездов" id="8b8b81b1-f262-4a32-a59d-04f1a0b212ac"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ЧатГруппыПроектаЖК" id="8c6a4ee7-6418-40f1-98a8-9a0fcb6a6f39"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ЧатГруппыПроектаЖК.Attribute.КогоУведомлять" id="9fc45f86-aa81-4b50-b8f5-389c30ee2848"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ДомаПроекта" id="a0c75dc4-13d1-48b2-8a15-014daabedb1c"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ВерификаторыПоДомам" id="ac445f57-3930-4946-87c0-933ac55c2697"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ЧатГруппыПроектаЖК.Attribute.ПриветСообщениеИд" id="ba9423ae-150a-44f4-b228-f4785f767ad2"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.Attribute.СервисныйБот" id="c4b41814-7832-41b6-8392-f334ffd418ff"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ВерифицированныеУчастники.Attribute.ТипУчастника" id="d3bc66d4-b944-4370-9d46-074deda88bfa"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ВерифицированныеУчастники.Attribute.РежимАнонимности" id="d9bca341-8ccf-4d92-8a72-c0be9a32c24c"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ДомаПроекта.Attribute.ДомСдан" id="e1f12964-0622-4ed3-87b4-fa2c86a947a2"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ЧатГруппыПроектаЖК.Attribute.ПриветСообщение" id="e8f11e41-dcd9-4b68-85ff-5492f59d71d3"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.Attribute.Верификатор" id="f702a847-c17c-4ca0-afcd-50b40b161b07"/>
+			<Metadata name="Catalog.ШахматкаПроектыЖК.TabularSection.ДомаПроекта.Attribute.Дом" id="fd064a32-148c-4b1c-aa7c-8edd1a04e15a"/>
+		</Metadata>
+		<Metadata name="Catalog.ШахматкаПроектыЖК.Form.ФормаВыбора" id="a66c4e20-0b10-43b9-b2b1-6805c8917b02" configVersion="bdabdeedae7e2042a1e62c528c49512100000000"/>
+		<Metadata name="Catalog.ШахматкаПроектыЖК.Form.ФормаВыбора.Form" id="a66c4e20-0b10-43b9-b2b1-6805c8917b02.0" configVersion="5f89c62216ddb649a73be81229614d3a00000000"/>
+		<Metadata name="Catalog.ШахматкаПроектыЖК.Form.ФормаСписка" id="699843a4-e851-4650-b848-acf808a00df6" configVersion="76e42bdfb537d34baa006299642f308d00000000"/>
+		<Metadata name="Catalog.ШахматкаПроектыЖК.Form.ФормаСписка.Form" id="699843a4-e851-4650-b848-acf808a00df6.0" configVersion="12d310c8e71f1a458980890dd3149cbb00000000"/>
+		<Metadata name="Catalog.ШахматкаПроектыЖК.Form.ФормаЭлемента" id="8301191e-cd70-4b41-b9c1-10c0ba3ef729" configVersion="43b6266ba2b0e64ebc8c9196afec017200000000"/>
+		<Metadata name="Catalog.ШахматкаПроектыЖК.Form.ФормаЭлемента.Form" id="8301191e-cd70-4b41-b9c1-10c0ba3ef729.0" configVersion="889d1f947c01e441bfda250994b9554e00000000"/>
+		<Metadata name="Catalog.ШахматкаРолиБотов" id="7e1af2f0-b2f1-4d4f-ad56-1e161d1eb344" configVersion="a68e2d20e873a24cbf273d5de6e0f94700000000"/>
+		<Metadata name="Catalog.ШахматкаРолиБотов.Form.ФормаСписка" id="9aa3a0a5-b563-43d4-9bbd-3bf97c7816aa" configVersion="9f69408048d4444ab64963503b2b051700000000"/>
+		<Metadata name="Catalog.ШахматкаРолиБотов.Form.ФормаСписка.Form" id="9aa3a0a5-b563-43d4-9bbd-3bf97c7816aa.0" configVersion="57bd55c49a6f924a81a05babd2ec754900000000"/>
+		<Metadata name="Catalog.ШахматкаРолиБотов.Form.ФормаЭлемента" id="15bdf0e8-4863-42f6-8766-cefa5454e1c7" configVersion="d36c9eccb3467647ac3616dc99ae3aed00000000"/>
+		<Metadata name="Catalog.ШахматкаРолиБотов.Form.ФормаЭлемента.Form" id="15bdf0e8-4863-42f6-8766-cefa5454e1c7.0" configVersion="b2cf444ea5fe6e408562ca227669b04e00000000"/>
+		<Metadata name="Catalog.ШахматкаТипЧатГруппы" id="b5693f5a-f525-4d40-8fba-f516e9f6cd04" configVersion="d12c3cadfb7518468f85888bd941040b00000000"/>
+		<Metadata name="Catalog.ШахматкаТипЧатГруппы.Form.ФормаСписка" id="f0e7dfa3-db73-4d33-b4eb-6f7d3a274366" configVersion="8f1ba7348fb72c4f8c27a968e1757d1700000000"/>
+		<Metadata name="Catalog.ШахматкаТипЧатГруппы.Form.ФормаСписка.Form" id="f0e7dfa3-db73-4d33-b4eb-6f7d3a274366.0" configVersion="ab1d357e447070458a1e626629e5b0a800000000"/>
+		<Metadata name="Catalog.ШахматкаТипЧатГруппы.Form.ФормаЭлемента" id="a496c3df-b3ab-4cb1-a912-062f68f416d4" configVersion="42e310b6431e404ea709d594d57b0c2f00000000"/>
+		<Metadata name="Catalog.ШахматкаТипЧатГруппы.Form.ФормаЭлемента.Form" id="a496c3df-b3ab-4cb1-a912-062f68f416d4.0" configVersion="939701ffb2946a488b880f748c4110ae00000000"/>
+		<Metadata name="Catalog.ШахматкаТипыАдминистраторов" id="a6988049-55ee-4c59-87b9-058792e852da" configVersion="8aaa9fbda9deca4cb34ab22183031dc100000000"/>
+		<Metadata name="Catalog.ШахматкаТипыАдминистраторов.Form.ФормаСписка" id="3f6ea5c9-cce9-4d47-81a4-a4555fb1679e" configVersion="f975f1da510f3b489daa45a186ec367500000000"/>
+		<Metadata name="Catalog.ШахматкаТипыАдминистраторов.Form.ФормаСписка.Form" id="3f6ea5c9-cce9-4d47-81a4-a4555fb1679e.0" configVersion="a3bc18aac5b2cb4ea5d18e76c3e7e4a400000000"/>
+		<Metadata name="Catalog.ШахматкаТипыАдминистраторов.Form.ФормаЭлемента" id="bf452cf4-ee95-40a8-964f-09f901412656" configVersion="291b6245bb08fe43abb300ddec3a928d00000000"/>
+		<Metadata name="Catalog.ШахматкаТипыАдминистраторов.Form.ФормаЭлемента.Form" id="bf452cf4-ee95-40a8-964f-09f901412656.0" configVersion="1432c2d2bfcc084c8ce6a531a3c2df0c00000000"/>
+		<Metadata name="Catalog.ШахматкаТипыЖильцов" id="46485db5-7fac-4113-a965-7ac9ce6d7813" configVersion="57abb44da5fd4943ab8f1984fcb1159e00000000"/>
+		<Metadata name="Catalog.ШахматкаТипыЖильцов.Form.ФормаСписка" id="e397ef67-bc5a-4da7-ac63-2191f3e886a0" configVersion="c65f44538138854ab4e639b5ed77d6e100000000"/>
+		<Metadata name="Catalog.ШахматкаТипыЖильцов.Form.ФормаСписка.Form" id="e397ef67-bc5a-4da7-ac63-2191f3e886a0.0" configVersion="cada84ba5888be46bbb61258ed675a3d00000000"/>
+		<Metadata name="Catalog.ШахматкаТипыЖильцов.Form.ФормаЭлемента" id="8d95f0bd-9ba3-4d24-a067-65dbfcf5f195" configVersion="05511df09fceae4e9396013ab4bdaf9000000000"/>
+		<Metadata name="Catalog.ШахматкаТипыЖильцов.Form.ФормаЭлемента.Form" id="8d95f0bd-9ba3-4d24-a067-65dbfcf5f195.0" configVersion="d40f529196b29a42b5919826fe27f80600000000"/>
+		<Metadata name="Catalog.ШахматкаТипыОбъявлений" id="a83fb5f7-1f43-4261-b1ba-dfa4c63642ef" configVersion="bc5c36d9e67e524d8d3e652fad0aeae700000000">
+			<Metadata name="Catalog.ШахматкаТипыОбъявлений.TabularSection.ВключенныеКатегории.Attribute.Категория" id="377f0031-4011-4f47-aed1-1cbe524b18be"/>
+			<Metadata name="Catalog.ШахматкаТипыОбъявлений.Attribute.Порядок" id="9754ca1e-f1d5-4768-b1ff-32ba91b9817a"/>
+			<Metadata name="Catalog.ШахматкаТипыОбъявлений.Attribute.Хештег" id="cc7ab059-4cca-4838-b8cf-44510a44d673"/>
+			<Metadata name="Catalog.ШахматкаТипыОбъявлений.TabularSection.ВключенныеКатегории" id="cd76999c-9785-4186-99dc-c4d84fca5d8a"/>
+		</Metadata>
+		<Metadata name="Catalog.ШахматкаТипыОбъявлений.Form.ФормаСписка" id="8d1d81b4-778b-4142-b17a-a22455aea555" configVersion="b040d65356ee54428ed7083671c7ff8000000000"/>
+		<Metadata name="Catalog.ШахматкаТипыОбъявлений.Form.ФормаСписка.Form" id="8d1d81b4-778b-4142-b17a-a22455aea555.0" configVersion="2620917d435c6e4ab8a3ed95aac5a57300000000"/>
+		<Metadata name="Catalog.ШахматкаТипыОбъявлений.Form.ФормаЭлемента" id="32f0b121-0ac8-492e-963c-76739127ef85" configVersion="067c43dfea7bef4092fbded678279dae00000000"/>
+		<Metadata name="Catalog.ШахматкаТипыОбъявлений.Form.ФормаЭлемента.Form" id="32f0b121-0ac8-492e-963c-76739127ef85.0" configVersion="27b71de0e4ba1041a15e9c4c4960ccd100000000"/>
+		<Metadata name="Catalog.ШахматкаУлицы" id="a912948c-50cd-461f-a249-4fa927aed52d" configVersion="9e4ec84459a07045a8c6b9bfdf4357db00000000"/>
+		<Metadata name="Catalog.ШахматкаУлицы.Form.ФормаСписка" id="71c340da-a76a-4732-a683-3a987f93ede8" configVersion="86db3067e555564188c7bff8f22e08d700000000"/>
+		<Metadata name="Catalog.ШахматкаУлицы.Form.ФормаСписка.Form" id="71c340da-a76a-4732-a683-3a987f93ede8.0" configVersion="8acb35d0420ab64a9ee55bc0004062a800000000"/>
+		<Metadata name="Catalog.ШахматкаУлицы.Form.ФормаЭлемента" id="c11c7155-08f4-41ba-b634-1a2e29a0aa28" configVersion="ef7d8f4c877d3743a42fcdbc239e680900000000"/>
+		<Metadata name="Catalog.ШахматкаУлицы.Form.ФормаЭлемента.Form" id="c11c7155-08f4-41ba-b634-1a2e29a0aa28.0" configVersion="443b318406bc174595d707eb381a6cd600000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмПараметры" id="365b9511-41b9-4d8b-9b9c-b75dce69770a" configVersion="dc4bfdbb29618a4cb5c03d01d1672ca400000000">
+			<Metadata name="ChartOfCharacteristicTypes.ТелеграмПараметры.Attribute.ИсточникЗначения" id="9a954efd-58db-48d6-86ce-cb0919e73c0b"/>
+			<Metadata name="ChartOfCharacteristicTypes.ТелеграмПараметры.Attribute.Описание" id="bea2c421-df31-4388-ad5f-b3322ecf245c"/>
+			<Metadata name="ChartOfCharacteristicTypes.ТелеграмПараметры.Attribute.Бот" id="f2491fb6-5c48-4e00-aae7-666cf4729849"/>
+		</Metadata>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмПараметры.Form.ФормаВыбора" id="e56461d1-e53e-4d36-bf25-f85cec89155b" configVersion="fe94d8f12b12024bb06ec7b0d7e2889e00000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмПараметры.Form.ФормаВыбора.Form" id="e56461d1-e53e-4d36-bf25-f85cec89155b.0" configVersion="f7a99e165c1df4409b049d27e108750b00000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмПараметры.Form.ФормаСписка" id="08ce916f-59fc-43f9-b049-490192e9835d" configVersion="32799c23e5625140a31223575e98364800000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмПараметры.Form.ФормаСписка.Form" id="08ce916f-59fc-43f9-b049-490192e9835d.0" configVersion="e682ea652174dd4e886a4074ef2eaa8a00000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмПараметры.Form.ФормаЭлемента" id="6bed787b-79dd-4d02-95f5-c172edca9b2e" configVersion="be3bb7905021ee4c90346bd57ea2fc2200000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмПараметры.Form.ФормаЭлемента.Form" id="6bed787b-79dd-4d02-95f5-c172edca9b2e.0" configVersion="a1d2e9c668b4b446ba1da256f856580900000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмПараметры.Help" id="365b9511-41b9-4d8b-9b9c-b75dce69770a.5" configVersion="845a3814d245a940984cd2fbf15a2bf900000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмПараметры.ManagerModule" id="365b9511-41b9-4d8b-9b9c-b75dce69770a.16" configVersion="5a5ae34158319844bd432a4c6e9e13ef00000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмПараметры.ObjectModule" id="365b9511-41b9-4d8b-9b9c-b75dce69770a.15" configVersion="8fec57d144207949a5bdcd845ecbed0400000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмПараметры.Template.СтрокаXML" id="256fa51a-17fa-4e81-96a8-42ee747263db" configVersion="541aa8fe8717404eadd4185679a53f7600000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмПараметры.Template.СтрокаXML.Template" id="256fa51a-17fa-4e81-96a8-42ee747263db.0" configVersion="4d2155df3bb0454ba23767121c39f30e00000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия" id="6b8c6a5c-705f-44fb-9fda-e39bd6ba95b0" configVersion="5a2bda7dad7fcc4bb882e6a5e893e3c300000000">
+			<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Attribute.КодОтвета" id="b40ba989-f627-4736-947c-b16e6fecfb5d"/>
+			<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Attribute.Описание" id="bf92e834-6b9b-413c-a3c9-14eb4ec349a2"/>
+		</Metadata>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Form.ПроверкаПараметраНаЗначение" id="558b6a61-12e3-4029-8495-e08e4df5b30a" configVersion="3aa2eea8df290241b14fb68b22daf1c400000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Form.ПроверкаПараметраНаЗначение.Form" id="558b6a61-12e3-4029-8495-e08e4df5b30a.0" configVersion="b2ef875a1916d5449e76e1bf2000ec4a00000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Form.ФормаВыбора" id="65d5825d-0a5b-40b1-b232-0ad9418766a1" configVersion="353a7767265d9b4c910d63dbc31798fb00000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Form.ФормаВыбора.Form" id="65d5825d-0a5b-40b1-b232-0ad9418766a1.0" configVersion="11336a08e3b9f9419763ef116bbffdcf00000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Form.ФормаВыбораГруппы" id="a71cab59-1a40-49e4-9b7f-b3d02e092fd1" configVersion="ffc45d39f05b194085c234069b6eb62300000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Form.ФормаВыбораГруппы.Form" id="a71cab59-1a40-49e4-9b7f-b3d02e092fd1.0" configVersion="dddb817acefdea41b843b96da0f2bed400000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Form.ФормаГруппы" id="5ae6c45e-82b4-42fb-8e03-e0226eccf4a4" configVersion="e59396405803d342b1d47831750814fb00000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Form.ФормаГруппы.Form" id="5ae6c45e-82b4-42fb-8e03-e0226eccf4a4.0" configVersion="3f9f606a2d587d42a76f9917e499cc7100000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Form.ФормаСписка" id="89a6d36d-763b-41c9-8a32-d8d87e35f2de" configVersion="1070e01c59094a4aa151ab27d9a6e91800000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Form.ФормаСписка.Form" id="89a6d36d-763b-41c9-8a32-d8d87e35f2de.0" configVersion="6650756db1ab5c4c80354ac578fe2a7a00000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Form.ФормаЭлемента" id="1fb5e8eb-a241-4bc7-bc4a-65b8ad11c040" configVersion="8426897cce216f4f83c629af719a123e00000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Form.ФормаЭлемента.Form" id="1fb5e8eb-a241-4bc7-bc4a-65b8ad11c040.0" configVersion="5615bfd208b46641b3c20edba7e29c2500000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Help" id="6b8c6a5c-705f-44fb-9fda-e39bd6ba95b0.5" configVersion="b84afd9d58210843a7281ec19a9212f200000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.ManagerModule" id="6b8c6a5c-705f-44fb-9fda-e39bd6ba95b0.16" configVersion="7c9f74223570bb40ad9089b567b94fdb00000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.ObjectModule" id="6b8c6a5c-705f-44fb-9fda-e39bd6ba95b0.15" configVersion="d0c5be71f521b4459164539c6a20859e00000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Predefined" id="6b8c6a5c-705f-44fb-9fda-e39bd6ba95b0.7" configVersion="d5635de54275644882a804afc82a178f00000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Template.Подсказка" id="0de38615-2ff6-4522-bfa5-ede95141611e" configVersion="c76504c1c7bc2c47be3b411b4f65fe4100000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ТелеграмУсловия.Template.Подсказка.Template" id="0de38615-2ff6-4522-bfa5-ede95141611e.0" configVersion="1f86cf4c6e249d47bd7ff4345647617a00000000"/>
+		<Metadata name="CommandGroup.ТелеграмКоманды" id="980796d7-6cb1-43a0-8f9e-8cfa987e0328" configVersion="676db93eff506d4b9beb1975ef222bf100000000"/>
+		<Metadata name="CommonCommand.ТелеграмКонструкторЗапроса" id="d1489953-7857-40fa-81c8-6676977f337c" configVersion="1ccc3057a8aed849a8cf5735f3d9f14f00000000"/>
+		<Metadata name="CommonCommand.ТелеграмКонструкторЗапроса.CommandModule" id="d1489953-7857-40fa-81c8-6676977f337c.2" configVersion="30ad6ec23761a04581c519c54b7e413600000000"/>
+		<Metadata name="CommonCommand.ТелеграмКонструкторФорматнойСтроки" id="975ba8fc-86b1-4c9b-9093-7e54236c28c8" configVersion="321e4644f7afd941aa34f35fb18ee8ed00000000"/>
+		<Metadata name="CommonCommand.ТелеграмКонструкторФорматнойСтроки.CommandModule" id="975ba8fc-86b1-4c9b-9093-7e54236c28c8.2" configVersion="79ebf3e815a3f8468db64fc32487330c00000000"/>
+		<Metadata name="CommonCommand.ТелеграмСправка" id="2a6b76fe-7656-4cac-b712-5b9bf15fd241" configVersion="ea1fbd59cfc87149b4bfec1ef6349a0600000000"/>
+		<Metadata name="CommonCommand.ТелеграмСправка.CommandModule" id="2a6b76fe-7656-4cac-b712-5b9bf15fd241.2" configVersion="cd841d463f52664ebe67f36c26e5292b00000000"/>
+		<Metadata name="CommonCommand.ТелеграмСтраницаПроекта" id="a16008dd-e995-4154-9b7c-7bf2c540978d" configVersion="5402448668119948bd8b5b3a32ecd43f00000000"/>
+		<Metadata name="CommonCommand.ТелеграмСтраницаПроекта.CommandModule" id="a16008dd-e995-4154-9b7c-7bf2c540978d.2" configVersion="c3aedcdf79050a4ea93019cdc844a38700000000"/>
+		<Metadata name="CommonModule.ПоиграйСоМной" id="c48c8fcc-5178-4121-aa1a-e05b663267c8" configVersion="d9281f6c923631499bccdeefc07140f800000000"/>
+		<Metadata name="CommonModule.ПоиграйСоМной.Module" id="c48c8fcc-5178-4121-aa1a-e05b663267c8.0" configVersion="21182b8f4e9f2c4fbedfcdf101cdccdc00000000"/>
+		<Metadata name="CommonModule.ТелеграмКлавиатураВыбораДаты" id="b37c12a7-f3d0-404e-813d-cf519de2b0c4" configVersion="9102c3ffd9bce64aba7fc30d668487ee00000000"/>
+		<Metadata name="CommonModule.ТелеграмКлавиатураВыбораДаты.Module" id="b37c12a7-f3d0-404e-813d-cf519de2b0c4.0" configVersion="120b62f1f7b74c46a3e3894f9284e1a200000000"/>
+		<Metadata name="CommonModule.ТелеграмКлиент" id="72a5463b-4d28-4514-935a-cc60db298036" configVersion="1a0e997b298a0147a10e48ecfe3f4d2800000000"/>
+		<Metadata name="CommonModule.ТелеграмКлиент.Module" id="72a5463b-4d28-4514-935a-cc60db298036.0" configVersion="5316481750f16740b688d00d04bf7e9a00000000"/>
+		<Metadata name="CommonModule.ТелеграмСервер" id="14dd409e-1213-42c8-9718-fe20ccd92794" configVersion="68a19412e1a6c14f9c514580cd2c06fb00000000"/>
+		<Metadata name="CommonModule.ТелеграмСервер.Module" id="14dd409e-1213-42c8-9718-fe20ccd92794.0" configVersion="cd0e4bb4948ea249b10aa64289a9e7da00000000"/>
+		<Metadata name="CommonModule.ТелеграмСерверПовтИсп" id="48842d2a-96b0-467a-be81-0e73650c1108" configVersion="a9284e08ad8d464e834930741a0667a800000000"/>
+		<Metadata name="CommonModule.ТелеграмСерверПовтИсп.Module" id="48842d2a-96b0-467a-be81-0e73650c1108.0" configVersion="db4fe51c47f0e24997807b0dd85e21c800000000"/>
+		<Metadata name="CommonModule.Шахматка" id="410af3e9-742a-4a6f-a6b2-6e2b6b6e46c5" configVersion="d923f39b3bc40b4496e00fe74716d37c00000000"/>
+		<Metadata name="CommonModule.Шахматка.Module" id="410af3e9-742a-4a6f-a6b2-6e2b6b6e46c5.0" configVersion="52d107a82abb6847964ebcd2836407bf00000000"/>
+		<Metadata name="CommonPicture.ПоиграйСоМной" id="7b0ee547-da6c-4bb7-80ad-e8a835b439b9" configVersion="97cf9850b782054095e071de1141fe3100000000"/>
+		<Metadata name="CommonPicture.ПоиграйСоМной.Picture" id="7b0ee547-da6c-4bb7-80ad-e8a835b439b9.0" configVersion="a90c5db9457fa64ab4a327e19297dc6c00000000"/>
+		<Metadata name="CommonPicture.ТелеграмВажностьВысокая" id="f4e80ca0-9bdb-41af-943f-bfd184e6b367" configVersion="917f1929f838fc499dad1cc6221e64b000000000"/>
+		<Metadata name="CommonPicture.ТелеграмВажностьВысокая.Picture" id="f4e80ca0-9bdb-41af-943f-bfd184e6b367.0" configVersion="83e2272141bad94fb101e2987737a3ab00000000"/>
+		<Metadata name="CommonPicture.ТелеграмЗеленыйШар" id="d5ee66f6-1832-4f5a-b6cc-94c7ae98b3e1" configVersion="d6353a44eb4eb2449154418a12d9809200000000"/>
+		<Metadata name="CommonPicture.ТелеграмЗеленыйШар.Picture" id="d5ee66f6-1832-4f5a-b6cc-94c7ae98b3e1.0" configVersion="85ff109180aa9a459a9e1f6ac814289e00000000"/>
+		<Metadata name="CommonPicture.ТелеграмИнформация" id="e47c449a-0c07-41c1-a1d9-a5af521ce16f" configVersion="955b191303619b43b343b83da526796c00000000"/>
+		<Metadata name="CommonPicture.ТелеграмИнформация.Picture" id="e47c449a-0c07-41c1-a1d9-a5af521ce16f.0" configVersion="47fe2fa8be420b48a5f78da96f589c8f00000000"/>
+		<Metadata name="CommonPicture.ТелеграмКопировать" id="12920a3e-89e6-4941-a86c-bd5fa03c87f8" configVersion="ae27163bd8157541939e82e9001900ee00000000"/>
+		<Metadata name="CommonPicture.ТелеграмКопировать.Picture" id="12920a3e-89e6-4941-a86c-bd5fa03c87f8.0" configVersion="defebc7241f145408430f33079724c4d00000000"/>
+		<Metadata name="CommonPicture.ТелеграмКрасныйШар" id="b733350d-3577-48bf-a021-4af10617e850" configVersion="96538c0d07d07c42aaa55f157b61903100000000"/>
+		<Metadata name="CommonPicture.ТелеграмКрасныйШар.Picture" id="b733350d-3577-48bf-a021-4af10617e850.0" configVersion="921e11e5f2275646b78b6eb49e0269f000000000"/>
+		<Metadata name="CommonPicture.ТелеграмЛоготип16" id="b465b193-f78b-4da1-8b08-8ff11725976a" configVersion="31b1de0a302cf748be53988388b1d18600000000"/>
+		<Metadata name="CommonPicture.ТелеграмЛоготип16.Picture" id="b465b193-f78b-4da1-8b08-8ff11725976a.0" configVersion="4ee6d66b4b35b54dbdd5471ef0dc1f5000000000"/>
+		<Metadata name="CommonPicture.ТелеграмЛоготип32" id="25f83dc9-ab82-42c1-a174-0a7330c479b9" configVersion="c9b2717e541a9a4b980c6f1e4d9185a600000000"/>
+		<Metadata name="CommonPicture.ТелеграмЛоготип32.Picture" id="25f83dc9-ab82-42c1-a174-0a7330c479b9.0" configVersion="9fc2a7624ad7d84e932f25f18a3e027400000000"/>
+		<Metadata name="CommonPicture.ТелеграмЛоготипПроекта" id="3cd78f26-aa68-41b5-a800-2845a4d4c123" configVersion="01b2ebafef1a8a47a5e66608fe9517ef00000000"/>
+		<Metadata name="CommonPicture.ТелеграмЛоготипПроекта.Picture" id="3cd78f26-aa68-41b5-a800-2845a4d4c123.0" configVersion="e519b7c20735f44f83ef228b13ce28fd00000000"/>
+		<Metadata name="CommonPicture.ТелеграмПиктограммыЭлементов" id="e2651352-24a8-4838-ab96-e1c22e6c640d" configVersion="0e156b4679dc504ea0452ab07dabc6c300000000"/>
+		<Metadata name="CommonPicture.ТелеграмПиктограммыЭлементов.Picture" id="e2651352-24a8-4838-ab96-e1c22e6c640d.0" configVersion="19754acf996f924ea837e409e19b7b0f00000000"/>
+		<Metadata name="CommonPicture.ТелеграмЭмодзи" id="755f2a7e-7040-4d93-8332-becb316642f7" configVersion="761daf1ae32dc64a87407360ea5fe66500000000"/>
+		<Metadata name="CommonPicture.ТелеграмЭмодзи.Picture" id="755f2a7e-7040-4d93-8332-becb316642f7.0" configVersion="2de550a19d303048a1812df2cc259b8600000000"/>
+		<Metadata name="CommonPicture.ШахматкаДомовой" id="4f537621-e721-4d0c-b7a8-02797edf7913" configVersion="7373f465f910c34dbdbea83de2f69a7100000000"/>
+		<Metadata name="CommonPicture.ШахматкаДомовой.Picture" id="4f537621-e721-4d0c-b7a8-02797edf7913.0" configVersion="25a42f045bb1e0419196dbff11d9f8aa00000000"/>
+		<Metadata name="Configuration.КонструкторБотовТелеграм" id="dcbbc3ce-631f-4ffc-a206-2da2de7fe619" configVersion="21a934936418574694841519e0b29e7e00000000"/>
+		<Metadata name="Constant.ТелеграмТекущаяВерсия" id="2fb2f4cd-f36f-40ca-b58a-dfe8c8b09d68" configVersion="fcff8a8a6a07a243bd2a481b5d542f1100000000"/>
+		<Metadata name="DataProcessor.ТелеграмПолучениеОбновлений" id="ac8ce8ee-236c-4446-923f-0a6b6ed68de6" configVersion="5c54bdc879846c4590002fc0a376047c00000000">
+			<Metadata name="DataProcessor.ТелеграмПолучениеОбновлений.Attribute.ВыводитьСообщения" id="1c992770-0a78-4f38-9807-ed626adf5e01"/>
+			<Metadata name="DataProcessor.ТелеграмПолучениеОбновлений.Attribute.Режим" id="3970dc5c-4f1b-49aa-ab64-d2dd4a910ccd"/>
+			<Metadata name="DataProcessor.ТелеграмПолучениеОбновлений.Attribute.БлокироватьЗакрытиеФормы" id="7f034bca-1cc8-4da6-bc23-ed64d1f8ffc5"/>
+			<Metadata name="DataProcessor.ТелеграмПолучениеОбновлений.Attribute.Бот" id="a8e7b4ee-3450-4e72-9036-b9a368b9fb36"/>
+			<Metadata name="DataProcessor.ТелеграмПолучениеОбновлений.Command.ТелеграмПолучениеОбновлений" id="d527df50-8ff1-4aca-9452-68bfae4c73ce"/>
+		</Metadata>
+		<Metadata name="DataProcessor.ТелеграмПолучениеОбновлений.Command.ТелеграмПолучениеОбновлений.CommandModule" id="d527df50-8ff1-4aca-9452-68bfae4c73ce.2" configVersion="525b9c5dc7a7be4d9f534e8e4ec26a8300000000"/>
+		<Metadata name="DataProcessor.ТелеграмПолучениеОбновлений.Form.Форма" id="6965d1e6-20ee-4632-8f7f-e5296ad36468" configVersion="ae8242c62188e94b92455863d368f2d100000000"/>
+		<Metadata name="DataProcessor.ТелеграмПолучениеОбновлений.Form.Форма.Form" id="6965d1e6-20ee-4632-8f7f-e5296ad36468.0" configVersion="8fe22ae9d297bd429f326108ebdaec7100000000"/>
+		<Metadata name="DataProcessor.ТелеграмПолучениеОбновлений.Help" id="ac8ce8ee-236c-4446-923f-0a6b6ed68de6.1" configVersion="ad1eb805b918704cb455d4134ef71ca500000000"/>
+		<Metadata name="Enum.ТелеграмВидыКлавиатуры" id="33e79a75-ae43-449c-96e6-2303351faab0" configVersion="e672e520c1e6b845ade0f393e7cc209500000000">
+			<Metadata name="Enum.ТелеграмВидыКлавиатуры.EnumValue.Стандартная" id="9dc7be6c-3864-4425-b5af-d8dd81e12f3e"/>
+			<Metadata name="Enum.ТелеграмВидыКлавиатуры.EnumValue.Контекстная" id="d401ad86-ab79-4b6d-9e0c-7f753a1bdd86"/>
+		</Metadata>
+		<Metadata name="Enum.ТелеграмВидыСравнения" id="1a212c82-e36a-4960-a2ca-bbe84d0ef9d7" configVersion="75822b367df5a04285baa4f705b8b8ad00000000">
+			<Metadata name="Enum.ТелеграмВидыСравнения.EnumValue.НачинаетсяС" id="5baf90fc-dc22-432c-8564-cbc391875833"/>
+			<Metadata name="Enum.ТелеграмВидыСравнения.EnumValue.НеСодержит" id="666bc14d-03d2-4ab2-9591-7634339c7451"/>
+			<Metadata name="Enum.ТелеграмВидыСравнения.EnumValue.Меньше" id="6ad335ee-83e6-4294-87d8-c428db181fac"/>
+			<Metadata name="Enum.ТелеграмВидыСравнения.EnumValue.МеньшеИлиРавно" id="6b5869d3-b730-4b70-a095-622ce71cde1a"/>
+			<Metadata name="Enum.ТелеграмВидыСравнения.EnumValue.Равно" id="9559a504-58f0-43d6-8af1-cbd0011db8a3"/>
+			<Metadata name="Enum.ТелеграмВидыСравнения.EnumValue.НеНачинаетсяС" id="a855dba6-f340-4505-8cb7-78da4eb101a9"/>
+			<Metadata name="Enum.ТелеграмВидыСравнения.EnumValue.Содержит" id="a90dafc8-27fc-4a50-9ba5-929d86e0be31"/>
+			<Metadata name="Enum.ТелеграмВидыСравнения.EnumValue.Заполнено" id="bf73dd86-4161-4985-acee-5de6da19127d"/>
+			<Metadata name="Enum.ТелеграмВидыСравнения.EnumValue.БольшеИлиРавно" id="c0587bcb-f878-43dd-90d0-a0405e4043b5"/>
+			<Metadata name="Enum.ТелеграмВидыСравнения.EnumValue.Больше" id="da01b01e-6d4d-4889-8e42-88aaf6904a27"/>
+			<Metadata name="Enum.ТелеграмВидыСравнения.EnumValue.НеЗаполнено" id="dc4850ca-1207-4480-98d7-49653469fb33"/>
+			<Metadata name="Enum.ТелеграмВидыСравнения.EnumValue.НеРавно" id="fc7746c8-5872-4118-8f74-9df5f77dfb10"/>
+		</Metadata>
+		<Metadata name="Enum.ТелеграмВидыСравнения.ManagerModule" id="1a212c82-e36a-4960-a2ca-bbe84d0ef9d7.0" configVersion="da458c935e993d4fabf94ddf90c80f7d00000000"/>
+		<Metadata name="Enum.ТелеграмЛогическиеГруппы" id="ee5682ae-1427-4a74-99f9-133e21f838ba" configVersion="5addb49ec41c114b89c62b09f85ca2bc00000000">
+			<Metadata name="Enum.ТелеграмЛогическиеГруппы.EnumValue.ГруппаИли" id="3bfcb61b-b201-4282-b226-0e8120c96bc2"/>
+			<Metadata name="Enum.ТелеграмЛогическиеГруппы.EnumValue.ГруппаИ" id="ae512c61-402f-4d1e-b234-84cef8ec051d"/>
+		</Metadata>
+		<Metadata name="Enum.ТелеграмСобытияЖурнала" id="e0d4779d-a391-4b33-b7b2-2f87c28be1df" configVersion="5e8a8bd065b40b4499a102fc08dbfe6900000000">
+			<Metadata name="Enum.ТелеграмСобытияЖурнала.EnumValue.ВыполненаОбработка" id="2c8d99ef-8552-40e8-8848-791d1e542619"/>
+			<Metadata name="Enum.ТелеграмСобытияЖурнала.EnumValue.ВыполненМетод" id="a6a5dd0b-2f35-4f82-a8f6-791b9383e350"/>
+			<Metadata name="Enum.ТелеграмСобытияЖурнала.EnumValue.ЖурналОчищен" id="b99d3cc5-42d0-437d-8843-44350cab9d24"/>
+			<Metadata name="Enum.ТелеграмСобытияЖурнала.EnumValue.Вебхук" id="e9dcf301-6f8d-45c6-b9e8-289562e7874d"/>
+		</Metadata>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки" id="8aee8806-f0cc-4ab5-a97f-07313a22010e" configVersion="ebfea7ab4381f44b981574bd052cc75b00000000">
+			<Metadata name="Enum.ТелеграмСпециальныеОбработки.EnumValue.ОшибкаВКоде" id="4d5db4f8-cad7-4d5e-959a-b006ec25496c"/>
+			<Metadata name="Enum.ТелеграмСпециальныеОбработки.EnumValue.ОграниченныйДоступ" id="83cba594-6ac0-43b2-bcb9-625fe890d1e6"/>
+			<Metadata name="Enum.ТелеграмСпециальныеОбработки.EnumValue.ПередВыполнением" id="8aa3fdf7-4e42-4f15-88c4-fae842ac1665"/>
+			<Metadata name="Enum.ТелеграмСпециальныеОбработки.EnumValue.ПослеВыполнения" id="8ecf690e-87c3-4062-a5a1-52b03989927a"/>
+			<Metadata name="Enum.ТелеграмСпециальныеОбработки.EnumValue.ЗакрытДоступ" id="c21c1ee3-d8e0-4f9c-8856-9d1030f7360a"/>
+			<Metadata name="Enum.ТелеграмСпециальныеОбработки.EnumValue.ОткрытДоступ" id="cdc78c96-9c3d-4855-9fe1-0f276a069fd6"/>
+		</Metadata>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки.Form.ФормаВыбора" id="376aaed2-a3b9-4953-91af-a08938ce3733" configVersion="750f31fc0c1bd0498aa2bc4db54098cf00000000"/>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки.Form.ФормаВыбора.Form" id="376aaed2-a3b9-4953-91af-a08938ce3733.0" configVersion="55b176e49ac2ac43b2e27c7b9f2164ec00000000"/>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки.ManagerModule" id="8aee8806-f0cc-4ab5-a97f-07313a22010e.0" configVersion="0e6288a40d9c714082d4446e73b14e9500000000"/>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки.Template.ЗакрытДоступ" id="62ac6b16-a680-422b-ba48-e80ef48deb90" configVersion="e621d64019dcab45a42b669981ca38d300000000"/>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки.Template.ЗакрытДоступ.Template" id="62ac6b16-a680-422b-ba48-e80ef48deb90.0" configVersion="e4d5b279c611434bb6bd550725f55db000000000"/>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки.Template.ОграниченныйДоступ" id="9309d3de-d05d-48a2-ac5d-61776638b0b1" configVersion="5966771c8a93a44d94806cf81585912a00000000"/>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки.Template.ОграниченныйДоступ.Template" id="9309d3de-d05d-48a2-ac5d-61776638b0b1.0" configVersion="984f09385c798c47b30d81bc629c349200000000"/>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки.Template.ОткрытДоступ" id="513e6bb7-e6ee-4c37-be8c-fb3f4131585b" configVersion="8220766ae5b7674eb324a254dd907b1300000000"/>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки.Template.ОткрытДоступ.Template" id="513e6bb7-e6ee-4c37-be8c-fb3f4131585b.0" configVersion="93cadaa62d051b49876b519af17f349400000000"/>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки.Template.ОшибкаВКоде" id="5c3b5c3b-d9a0-48d3-83b4-722bed9504b6" configVersion="58de399eef28fd479db1835d1abdf38000000000"/>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки.Template.ОшибкаВКоде.Template" id="5c3b5c3b-d9a0-48d3-83b4-722bed9504b6.0" configVersion="7650b3d29e49144f969677e2c4116de500000000"/>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки.Template.ПередВыполнением" id="a6d5b07e-3989-4b8e-a989-5f3caef34a46" configVersion="a6de5560eced5749b12e8e616b90ceaa00000000"/>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки.Template.ПередВыполнением.Template" id="a6d5b07e-3989-4b8e-a989-5f3caef34a46.0" configVersion="6a9c027e90021e4cb2d0eb7dec29ca6900000000"/>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки.Template.ПослеВыполнения" id="36c7ae50-3bd4-49df-a53e-2b1d6e190497" configVersion="afb365417934af4c97e458f72334e70a00000000"/>
+		<Metadata name="Enum.ТелеграмСпециальныеОбработки.Template.ПослеВыполнения.Template" id="36c7ae50-3bd4-49df-a53e-2b1d6e190497.0" configVersion="fd104f601a60f74b8c56a603515e805b00000000"/>
+		<Metadata name="Enum.ТелеграмСпособыЗапросов" id="3972eee6-26d5-4e3e-9fcc-7c6cd0a1f4f6" configVersion="5c65e80779d44942a09e3ee665ddb28000000000">
+			<Metadata name="Enum.ТелеграмСпособыЗапросов.EnumValue.Encoded" id="39bc28b5-4c00-489d-ae16-aceca61a877a"/>
+			<Metadata name="Enum.ТелеграмСпособыЗапросов.EnumValue.JSON" id="c5217600-166c-43a8-ac1d-de1e3b149122"/>
+			<Metadata name="Enum.ТелеграмСпособыЗапросов.EnumValue.Multipart" id="dc103c07-50ba-48f3-a38e-de89a7135c08"/>
+			<Metadata name="Enum.ТелеграмСпособыЗапросов.EnumValue.URL" id="e8125939-e139-46eb-815d-06f32c60e5aa"/>
+		</Metadata>
+		<Metadata name="Enum.ТелеграмСпособыСвязи" id="ed6dacb1-a0bf-4708-b782-f67f7286e2c8" configVersion="6dad3741483a72469dd51d1d369cbdcf00000000">
+			<Metadata name="Enum.ТелеграмСпособыСвязи.EnumValue.РегламентноеЗадание" id="4bde0881-907a-4d4b-8ddc-3f6fb1c36895"/>
+			<Metadata name="Enum.ТелеграмСпособыСвязи.EnumValue.Вебхук" id="4e0d7cea-209a-4d09-989b-e4b419058ad2"/>
+			<Metadata name="Enum.ТелеграмСпособыСвязи.EnumValue.ОбработчикОжидания" id="bee3621d-d803-474b-b693-f8f6c9aec416"/>
+			<Metadata name="Enum.ТелеграмСпособыСвязи.EnumValue.Вручную" id="f9313452-7fc9-414d-b21d-4418db55d7d7"/>
+		</Metadata>
+		<Metadata name="Enum.ШахматкаСтатусОбъявления" id="16222ddc-5025-4a00-8926-fe4990251848" configVersion="44c3a2cef822654e9f6ec47d8c01fa6d00000000">
+			<Metadata name="Enum.ШахматкаСтатусОбъявления.EnumValue.Черновик" id="0605b6e4-7247-48a4-956f-ec81be31feec"/>
+			<Metadata name="Enum.ШахматкаСтатусОбъявления.EnumValue.Устарело" id="271da70c-7f3f-48f1-8b6f-ecfe778ca015"/>
+			<Metadata name="Enum.ШахматкаСтатусОбъявления.EnumValue.НаИсправлении" id="526b1a1b-e763-405e-a89c-f659bb03d2e9"/>
+			<Metadata name="Enum.ШахматкаСтатусОбъявления.EnumValue.НаПроверке" id="723697ff-5ba5-427e-88ff-559a827c0203"/>
+			<Metadata name="Enum.ШахматкаСтатусОбъявления.EnumValue.Закрыто" id="7dd79edd-6c4d-4154-834c-6302ff0fec75"/>
+			<Metadata name="Enum.ШахматкаСтатусОбъявления.EnumValue.Неактуально" id="b00c8039-33bb-4a36-aac5-47af2376363b"/>
+			<Metadata name="Enum.ШахматкаСтатусОбъявления.EnumValue.Открыто" id="c3220bf9-dcfd-4766-aac5-515c276569ef"/>
+			<Metadata name="Enum.ШахматкаСтатусОбъявления.EnumValue.Продано" id="dd6c8d80-797f-4452-a2d3-0dec2a00dc87"/>
+		</Metadata>
+		<Metadata name="HTTPService.ТелеграмВебхук" id="768f4521-3393-490e-aa8b-79de3b27d10a" configVersion="574d12b9a6b5d542ab4f060da9af267d00000000">
+			<Metadata name="HTTPService.ТелеграмВебхук.URLTemplate.Любой.Method.Post" id="95efbcd4-6eae-47c4-a2bf-0c51bda59ec1"/>
+			<Metadata name="HTTPService.ТелеграмВебхук.URLTemplate.Любой" id="dc8d68f5-8c4e-4cff-8e7a-c9624c7b571f"/>
+			<Metadata name="HTTPService.ТелеграмВебхук.URLTemplate.Любой.Method.Get" id="e87e7f22-1fe5-4f49-8851-830a067a77ef"/>
+		</Metadata>
+		<Metadata name="HTTPService.ТелеграмВебхук.Module" id="768f4521-3393-490e-aa8b-79de3b27d10a.0" configVersion="c3e3db394dbd584aaf420781a0b6502d00000000"/>
+		<Metadata name="InformationRegister.ПоиграйСоМнойПоискОппонента" id="9c163093-eab1-4607-b357-5b032bed5057" configVersion="6ac73d41b0b303489b9c3821b0eb773d00000000">
+			<Metadata name="InformationRegister.ПоиграйСоМнойПоискОппонента.Dimension.ИдСообщения" id="0da57ef0-736c-4b65-bda1-2c50bdb1714b"/>
+			<Metadata name="InformationRegister.ПоиграйСоМнойПоискОппонента.Dimension.Игра" id="7d944fb9-16a6-494c-9d67-6d80bb050109"/>
+			<Metadata name="InformationRegister.ПоиграйСоМнойПоискОппонента.Dimension.Игрок1" id="cf8af29a-ed4a-4f4f-8621-60328e1a75dd"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ПоиграйСоМнойПоискОппонента.Form.ФормаЗаписи" id="bf3c0bf6-9fb2-4096-9d49-ae7180557bd3" configVersion="26e6966bd2472e4eaf1dc041191605ad00000000"/>
+		<Metadata name="InformationRegister.ПоиграйСоМнойПоискОппонента.Form.ФормаЗаписи.Form" id="bf3c0bf6-9fb2-4096-9d49-ae7180557bd3.0" configVersion="d424d36408714142a815c6ccf33ff3bd00000000"/>
+		<Metadata name="InformationRegister.ПоиграйСоМнойПоискОппонента.Form.ФормаСписка" id="ea47cd13-c1c9-4f01-b9d7-32dee7f70aa2" configVersion="4e3ca019c58a8e4083294fd4aa55fb1d00000000"/>
+		<Metadata name="InformationRegister.ПоиграйСоМнойПоискОппонента.Form.ФормаСписка.Form" id="ea47cd13-c1c9-4f01-b9d7-32dee7f70aa2.0" configVersion="8b7ec7f5a2c35440b10b23dc6c2f0caf00000000"/>
+		<Metadata name="InformationRegister.ПоиграйСоМнойСтатистика" id="3637a28f-be86-4e36-8310-7ff0a661987f" configVersion="74ecf0d85db99547b405166200a7d6a500000000">
+			<Metadata name="InformationRegister.ПоиграйСоМнойСтатистика.Dimension.Оппонент" id="1f0e4b1f-4379-4cd8-9203-f2514eb8491a"/>
+			<Metadata name="InformationRegister.ПоиграйСоМнойСтатистика.Resource.КолвоПоражений" id="267fcc8a-f1af-4ed7-bfc2-6edbb4711488"/>
+			<Metadata name="InformationRegister.ПоиграйСоМнойСтатистика.Resource.КолвоПобед" id="2c76b791-91f5-4b28-b78d-023f0ce66bd8"/>
+			<Metadata name="InformationRegister.ПоиграйСоМнойСтатистика.Dimension.Игрок" id="4435ea88-29c9-44db-94ad-5848f83d842c"/>
+			<Metadata name="InformationRegister.ПоиграйСоМнойСтатистика.Resource.ЗаработанныеОчки" id="704c5166-7ffa-4c90-b4aa-a3b2fb45971c"/>
+			<Metadata name="InformationRegister.ПоиграйСоМнойСтатистика.Dimension.Игра" id="94096718-e17a-4821-bfc3-a76490d63067"/>
+			<Metadata name="InformationRegister.ПоиграйСоМнойСтатистика.Resource.КоличествоСыгранныхБоев" id="cb430064-ec1f-4ccf-a326-b67c8cc9abcb"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ПоиграйСоМнойСтатистика.Form.ФормаЗаписи" id="3657b33f-ab39-4d4f-a2b1-02ac606dd17d" configVersion="f4de5b83c6c68c4d8952410a9cf537dd00000000"/>
+		<Metadata name="InformationRegister.ПоиграйСоМнойСтатистика.Form.ФормаЗаписи.Form" id="3657b33f-ab39-4d4f-a2b1-02ac606dd17d.0" configVersion="bf60126660c130448fd8bc329498926200000000"/>
+		<Metadata name="InformationRegister.ПоиграйСоМнойСтатистика.Form.ФормаСписка" id="d8b0728e-68d4-45aa-8e7b-d2c0b95a6a0f" configVersion="abbe7b60464ede4792b1a93bfe7d87af00000000"/>
+		<Metadata name="InformationRegister.ПоиграйСоМнойСтатистика.Form.ФормаСписка.Form" id="d8b0728e-68d4-45aa-8e7b-d2c0b95a6a0f.0" configVersion="e3200abbb2ffc14993e508047f4c357f00000000"/>
+		<Metadata name="InformationRegister.ПоиграйСоМнойФразыБота" id="58a4e998-bd7e-4097-91a0-cc0b8cd0d158" configVersion="14fb177bef50844b8ea8da00cb8eead400000000">
+			<Metadata name="InformationRegister.ПоиграйСоМнойФразыБота.Dimension.Фраза" id="5cf23a5b-e713-44ed-a583-6de583be511d"/>
+			<Metadata name="InformationRegister.ПоиграйСоМнойФразыБота.Dimension.Событие" id="67a9ec53-6ab9-4c06-ad84-58384eb17eb7"/>
+			<Metadata name="InformationRegister.ПоиграйСоМнойФразыБота.Dimension.НомерПП" id="70c0f773-00fe-4949-833f-ad9cad2e246b"/>
+			<Metadata name="InformationRegister.ПоиграйСоМнойФразыБота.Dimension.Игра" id="8fe82dbd-5126-4c3f-8a30-15454181ae24"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ПоиграйСоМнойФразыБота.Form.ФормаЗаписи" id="121df6cc-3fcf-49b4-829a-7282610cea86" configVersion="8a8d081b37dba4449e58da182bbebd8a00000000"/>
+		<Metadata name="InformationRegister.ПоиграйСоМнойФразыБота.Form.ФормаЗаписи.Form" id="121df6cc-3fcf-49b4-829a-7282610cea86.0" configVersion="787425184344dc45a2afe9aedf97772000000000"/>
+		<Metadata name="InformationRegister.ПоиграйСоМнойФразыБота.Form.ФормаСписка" id="67256160-68d5-481b-b9d1-877b251742ac" configVersion="7848789eee1adc4faa85bddb7a8c6b1b00000000"/>
+		<Metadata name="InformationRegister.ПоиграйСоМнойФразыБота.Form.ФормаСписка.Form" id="67256160-68d5-481b-b9d1-877b251742ac.0" configVersion="fb152aade7da5b41af63912fcc93d4e200000000"/>
+		<Metadata name="InformationRegister.ПоиграйСоМнойФразыБота.Help" id="58a4e998-bd7e-4097-91a0-cc0b8cd0d158.0" configVersion="93dcbe540e07c742a00f9935b5a964fe00000000"/>
+		<Metadata name="InformationRegister.ПоиграйСоМнойФразыБота.ManagerModule" id="58a4e998-bd7e-4097-91a0-cc0b8cd0d158.2" configVersion="0699b1a276146d4b999957a0698f673700000000"/>
+		<Metadata name="InformationRegister.ПоиграйСоМнойФразыБота.RecordSetModule" id="58a4e998-bd7e-4097-91a0-cc0b8cd0d158.1" configVersion="0b2c4575661b67448526b074b40f965200000000"/>
+		<Metadata name="InformationRegister.ТелеграмЖурнал" id="3004e7b0-70dd-4460-b668-3f5606575d77" configVersion="5d74f5880c235b4d9c727fe73ba0a3de00000000">
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Resource.Ошибка" id="1cb3bc0b-a557-4136-b6ca-93f55aa2bd17"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Resource.СпособСвязи" id="2b0c59b5-1c4d-4a1c-8012-c155adc42251"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Resource.Дата" id="2cdea527-6391-44e4-a91f-62ff0c30a180"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Resource.Сервис" id="35a21a2d-e96f-4501-8e1c-b4026ef950d5"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Resource.Пользователь" id="521cecf5-ecb5-44d9-aaa6-81f8392509e2"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Resource.Обработка" id="55b4c50e-1c24-4e1b-9628-5352c7e4e82d"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Resource.ИдСообщения" id="565f20ea-f66d-4844-af05-56d0a0a229b4"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Dimension.НомерПП" id="61962858-dd91-45cc-92a3-6a08a7ed9d19"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Attribute.ОписаниеОшибки" id="72329e0f-20cf-4d4d-a4f2-aa923aef68ca"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Resource.Пояснение" id="816e12c1-5119-409d-9ae9-6fd781804223"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Resource.ОшибкаТ" id="8be9d913-e083-457f-b305-1828e7d73a49"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Resource.Событие" id="9629deec-1c27-4449-9e35-70e1a7bab67a"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Dimension.Бот" id="a33b358d-d7d6-47aa-ba97-57ae53da8095"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Resource.Пусто" id="c8d028af-291a-44ff-b3b8-3f7c3e4d0d0a"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Resource.Чат" id="ce7b2b30-9954-4977-9ea0-0606d13f1a9f"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Resource.Метод" id="da7a9ce1-825b-4fad-b54e-c2aff07c4f9e"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Resource.ОтветСервера" id="f0ef8f5e-325e-4d94-9ea2-2749826eb770"/>
+			<Metadata name="InformationRegister.ТелеграмЖурнал.Resource.ДатаТелеграм" id="f398e8a0-9655-482f-9bfa-22ebddba74f2"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ТелеграмЖурнал.Form.ФормаЗаписи" id="11ebff46-2d7c-4613-b3ed-24a41be6a894" configVersion="25dfbc975bc6d4439dcd3701bce6ead300000000"/>
+		<Metadata name="InformationRegister.ТелеграмЖурнал.Form.ФормаЗаписи.Form" id="11ebff46-2d7c-4613-b3ed-24a41be6a894.0" configVersion="b1d29ed9174ceb43acc349211f02056800000000"/>
+		<Metadata name="InformationRegister.ТелеграмЖурнал.Form.ФормаСписка" id="de48045d-7d3b-467c-ab25-89db07090d27" configVersion="0dfef2a7bc6c404699d35dc4fe36e52e00000000"/>
+		<Metadata name="InformationRegister.ТелеграмЖурнал.Form.ФормаСписка.Form" id="de48045d-7d3b-467c-ab25-89db07090d27.0" configVersion="9ea8806d6d64834299f7e5cabf08755500000000"/>
+		<Metadata name="InformationRegister.ТелеграмЖурнал.Help" id="3004e7b0-70dd-4460-b668-3f5606575d77.0" configVersion="73d947fb755ffc499eac7cff5040113200000000"/>
+		<Metadata name="InformationRegister.ТелеграмЖурнал.ManagerModule" id="3004e7b0-70dd-4460-b668-3f5606575d77.2" configVersion="0ba3ff733bae1e4981ea81d2fbf3192000000000"/>
+		<Metadata name="InformationRegister.ТелеграмЗначенияПараметров" id="10c60c24-3b7e-4ee3-b40d-787ead8ab7fc" configVersion="7b8df1c0913e3049bdfe55ffd65af99f00000000">
+			<Metadata name="InformationRegister.ТелеграмЗначенияПараметров.Dimension.ЧатПользователь" id="e9d19308-5cfe-41d3-956a-18d5bd692bc8"/>
+			<Metadata name="InformationRegister.ТелеграмЗначенияПараметров.Dimension.Параметр" id="fe1f8993-3926-4884-b92e-9a8d4b1e7226"/>
+			<Metadata name="InformationRegister.ТелеграмЗначенияПараметров.Resource.Значение" id="fe25f99b-4352-49de-8824-43aaf5f2be1f"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ТелеграмЗначенияПараметров.Form.ФормаЗаписи" id="958adee8-974b-45e7-bc0c-c7026df03aba" configVersion="1cf0b1e7e3648749b28709312f17d6b300000000"/>
+		<Metadata name="InformationRegister.ТелеграмЗначенияПараметров.Form.ФормаЗаписи.Form" id="958adee8-974b-45e7-bc0c-c7026df03aba.0" configVersion="80dcdb42e581ac4189d7d8b73722d82900000000"/>
+		<Metadata name="InformationRegister.ТелеграмЗначенияПараметров.Form.ФормаСписка" id="99bcdb6b-6508-4795-b702-6a9a6b600e5d" configVersion="eb31c13c5648594b9efec18a4b1901c100000000"/>
+		<Metadata name="InformationRegister.ТелеграмЗначенияПараметров.Form.ФормаСписка.Form" id="99bcdb6b-6508-4795-b702-6a9a6b600e5d.0" configVersion="953a6f74bc025c449ac43116d961e9bc00000000"/>
+		<Metadata name="InformationRegister.ТелеграмЗначенияПараметров.Help" id="10c60c24-3b7e-4ee3-b40d-787ead8ab7fc.0" configVersion="9dcd8d7fdeedda40a5f5331b1fad266300000000"/>
+		<Metadata name="InformationRegister.ТелеграмЗначенияПараметров.ManagerModule" id="10c60c24-3b7e-4ee3-b40d-787ead8ab7fc.2" configVersion="26f0111ebd51784ea7ae93be2df11a4500000000"/>
+		<Metadata name="InformationRegister.ТелеграмИдентификаторыФайлов" id="3b78825c-df10-440b-86ec-a52f5d68ab73" configVersion="4ff838a627fa5648a0258dd72437c38700000000">
+			<Metadata name="InformationRegister.ТелеграмИдентификаторыФайлов.Resource.ДатаСледующейПроверки" id="4f89ee35-b045-4a35-9178-406cbee21f46"/>
+			<Metadata name="InformationRegister.ТелеграмИдентификаторыФайлов.Attribute.ОтветСервера" id="6eb6e389-5e9e-4b8a-a98c-400d3be0ca7f"/>
+			<Metadata name="InformationRegister.ТелеграмИдентификаторыФайлов.Dimension.КонтрольнаяСумма" id="6ebb0895-8bb2-4367-bc8b-d96bcdf6c1f7"/>
+			<Metadata name="InformationRegister.ТелеграмИдентификаторыФайлов.Dimension.Бот" id="7993dcf8-cecd-4bef-a348-f8f4fe2aca63"/>
+			<Metadata name="InformationRegister.ТелеграмИдентификаторыФайлов.Resource.Идентификатор" id="84d8ee64-b51b-4709-844d-67e8026d5d50"/>
+			<Metadata name="InformationRegister.ТелеграмИдентификаторыФайлов.Resource.ДатаДобавления" id="933ac559-87e6-4645-9e1a-07596c165b1d"/>
+			<Metadata name="InformationRegister.ТелеграмИдентификаторыФайлов.Dimension.Параметр" id="a6e1e03a-8db1-4293-8cbb-3157b1be15c2"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ТелеграмИдентификаторыФайлов.Form.ФормаЗаписи" id="2b5c74db-5969-4713-ac5b-a337e3bd86c0" configVersion="44c7c9593daeac46bd273b62ee078f9800000000"/>
+		<Metadata name="InformationRegister.ТелеграмИдентификаторыФайлов.Form.ФормаЗаписи.Form" id="2b5c74db-5969-4713-ac5b-a337e3bd86c0.0" configVersion="1c6de17fe2b15f48be33d9db4252327c00000000"/>
+		<Metadata name="InformationRegister.ТелеграмИдентификаторыФайлов.Form.ФормаСписка" id="17151d24-e36f-441a-981e-686cdb906a3a" configVersion="9e2c82ce4cf25548b18a60df432e8cc000000000"/>
+		<Metadata name="InformationRegister.ТелеграмИдентификаторыФайлов.Form.ФормаСписка.Form" id="17151d24-e36f-441a-981e-686cdb906a3a.0" configVersion="a4b56022ad096c4dac195f3e6f99365500000000"/>
+		<Metadata name="InformationRegister.ТелеграмИдентификаторыФайлов.Help" id="3b78825c-df10-440b-86ec-a52f5d68ab73.0" configVersion="8fe885cc3f1b4b4793586c44e7ec69b300000000"/>
+		<Metadata name="InformationRegister.ТелеграмИзбранныеМетоды" id="50064d71-8ab3-452a-8b3c-3934bc2043b4" configVersion="663a1fa5ac87ed419f393a1af6d66c4a00000000">
+			<Metadata name="InformationRegister.ТелеграмИзбранныеМетоды.Resource.Сортировка" id="5f01a120-3367-400b-a9de-88e59bc643e9"/>
+			<Metadata name="InformationRegister.ТелеграмИзбранныеМетоды.Resource.ИмяКнопки" id="b143184f-77b0-49fc-98fd-c0ccb705e03a"/>
+			<Metadata name="InformationRegister.ТелеграмИзбранныеМетоды.Dimension.Метод" id="f8482c4f-0120-4a64-9054-07fd39830a37"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ТелеграмИзбранныеМетоды.Form.ФормаЗаписи" id="6809d2a6-aa21-44d8-aeeb-cba3d7b2ac59" configVersion="20e3277089ab9e428b5d0e7c7ae2c7f600000000"/>
+		<Metadata name="InformationRegister.ТелеграмИзбранныеМетоды.Form.ФормаЗаписи.Form" id="6809d2a6-aa21-44d8-aeeb-cba3d7b2ac59.0" configVersion="ebe4e8da0b13c4459b96dcd08a979cee00000000"/>
+		<Metadata name="InformationRegister.ТелеграмИзбранныеМетоды.Form.ФормаСписка" id="4cfaca6c-2069-491c-ac53-d008a2146ac8" configVersion="dba841bd4ba9ad4e91313a60e8419b2900000000"/>
+		<Metadata name="InformationRegister.ТелеграмИзбранныеМетоды.Form.ФормаСписка.Form" id="4cfaca6c-2069-491c-ac53-d008a2146ac8.0" configVersion="08c9fa525180f54f81486ed4626bc43b00000000"/>
+		<Metadata name="InformationRegister.ТелеграмИзбранныеМетоды.Help" id="50064d71-8ab3-452a-8b3c-3934bc2043b4.0" configVersion="33049b67ad2d7640a3e316df7f3e377400000000"/>
+		<Metadata name="InformationRegister.ТелеграмИзбранныеФрагменты" id="a630fca5-100e-44ea-9db8-542c339b98c3" configVersion="582aa5e90c017346a0520ce428e8614b00000000">
+			<Metadata name="InformationRegister.ТелеграмИзбранныеФрагменты.Resource.ИмяКнопки" id="330c1451-3495-4133-a988-b7fbe0a5da8b"/>
+			<Metadata name="InformationRegister.ТелеграмИзбранныеФрагменты.Dimension.Фрагмент" id="49e46f28-958d-4194-a615-b0c1448ab9f7"/>
+			<Metadata name="InformationRegister.ТелеграмИзбранныеФрагменты.Resource.Сортировка" id="a3998c58-862f-4f4b-b368-ca411ba9c4b5"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ТелеграмИзбранныеФрагменты.Form.ФормаЗаписи" id="dc30c59d-9b06-4181-baed-51618f57791b" configVersion="accddde8ca804348966cd2e3782e5ea100000000"/>
+		<Metadata name="InformationRegister.ТелеграмИзбранныеФрагменты.Form.ФормаЗаписи.Form" id="dc30c59d-9b06-4181-baed-51618f57791b.0" configVersion="14b344f105cbeb4ba8e19031f40f26f500000000"/>
+		<Metadata name="InformationRegister.ТелеграмИзбранныеФрагменты.Form.ФормаСписка" id="bba2a7bc-6913-4452-9adc-c1d7c3455da8" configVersion="92ca8167136a5e49a389017a7288190100000000"/>
+		<Metadata name="InformationRegister.ТелеграмИзбранныеФрагменты.Form.ФормаСписка.Form" id="bba2a7bc-6913-4452-9adc-c1d7c3455da8.0" configVersion="a65e5aae7fc10d4496b1d14fb7f4fccf00000000"/>
+		<Metadata name="InformationRegister.ТелеграмИзбранныеФрагменты.Help" id="a630fca5-100e-44ea-9db8-542c339b98c3.0" configVersion="0b3ae7845d2d0342becc8e826d2008a600000000"/>
+		<Metadata name="InformationRegister.ТелеграмСмещение" id="82763fb3-9092-481a-88a1-4f765a465afc" configVersion="b9eb443783402046b0cc0c0c1ffc9ce300000000">
+			<Metadata name="InformationRegister.ТелеграмСмещение.Dimension.Бот" id="a038b84c-69f8-479c-a0d4-4d6f82d210cb"/>
+			<Metadata name="InformationRegister.ТелеграмСмещение.Resource.Смещение" id="e8f4c344-cc5d-4ef1-9a45-5d443da93c10"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ТелеграмСмещение.ManagerModule" id="82763fb3-9092-481a-88a1-4f765a465afc.2" configVersion="09a76a954e5aac409b14590edc1c1a7100000000"/>
+		<Metadata name="InformationRegister.ТелеграмСтатистика" id="c9478948-2692-41fe-9990-c3b672704e45" configVersion="27006f82fc864e419f18f09b2e86a03900000000">
+			<Metadata name="InformationRegister.ТелеграмСтатистика.Dimension.Пользователь" id="18d05b22-dc08-47d1-8b37-fb4d54387927"/>
+			<Metadata name="InformationRegister.ТелеграмСтатистика.Dimension.Бот" id="a875065e-b8ec-4b89-8ba1-31458c5d5a7d"/>
+			<Metadata name="InformationRegister.ТелеграмСтатистика.Resource.Принято" id="deda141e-8750-47e8-97f4-e14438ad3e75"/>
+			<Metadata name="InformationRegister.ТелеграмСтатистика.Dimension.Чат" id="ea1bf35a-5f3b-40f7-9637-077b624159b7"/>
+			<Metadata name="InformationRegister.ТелеграмСтатистика.Resource.Обновлено" id="ec543679-1bfd-42c8-8934-f39b920aa266"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ТелеграмСтатистика.Form.ФормаЗаписи" id="e77246aa-d0f9-42b8-a2b4-32f8f72de81e" configVersion="1e6df57df814c748b99e6571dfa836e500000000"/>
+		<Metadata name="InformationRegister.ТелеграмСтатистика.Form.ФормаЗаписи.Form" id="e77246aa-d0f9-42b8-a2b4-32f8f72de81e.0" configVersion="f807611d93dcce40a44f7b884a642f1700000000"/>
+		<Metadata name="InformationRegister.ТелеграмСтатистика.Form.ФормаСписка" id="14f48dcc-44ac-47e7-b264-5a193f37908d" configVersion="adbce9b8aee9cc46869627dbca8c75af00000000"/>
+		<Metadata name="InformationRegister.ТелеграмСтатистика.Form.ФормаСписка.Form" id="14f48dcc-44ac-47e7-b264-5a193f37908d.0" configVersion="eb9288768fa18f40be7d8e181713404e00000000"/>
+		<Metadata name="InformationRegister.ТелеграмСтатистика.Help" id="c9478948-2692-41fe-9990-c3b672704e45.0" configVersion="4d7d658220749145845fbcdd734c795c00000000"/>
+		<Metadata name="InformationRegister.ТелеграмСтатистика.ManagerModule" id="c9478948-2692-41fe-9990-c3b672704e45.2" configVersion="4fbbbdcfd96fdb4197022789d8f4dafe00000000"/>
+		<Metadata name="InformationRegister.ТелеграмТаймеры" id="3d5f2d7e-5f1d-47c7-b863-0e91ac9b8b96" configVersion="6fdc8d2141252745af77f0900f1221fa00000000">
+			<Metadata name="InformationRegister.ТелеграмТаймеры.Resource.Пояснение" id="2a85bd8f-10fb-4a3e-8c08-aa3de1b932f1"/>
+			<Metadata name="InformationRegister.ТелеграмТаймеры.Resource.Условие" id="326443dd-775c-46c7-9e8b-2d4b6858b360"/>
+			<Metadata name="InformationRegister.ТелеграмТаймеры.Resource.Обработка" id="3421883e-ae19-4930-8b4a-6a6492f592c1"/>
+			<Metadata name="InformationRegister.ТелеграмТаймеры.Dimension.НомерПП" id="573529f8-0b49-41fe-b8f2-0369a649ab05"/>
+			<Metadata name="InformationRegister.ТелеграмТаймеры.Attribute.ДатаВыполнения" id="5eb412dc-8e1b-46e0-8aeb-5dabc9afbb07"/>
+			<Metadata name="InformationRegister.ТелеграмТаймеры.Resource.ВремяАктуальности" id="6484a518-1457-4ef5-894b-121f895325e9"/>
+			<Metadata name="InformationRegister.ТелеграмТаймеры.Resource.Выполнено" id="8b9413b1-14f2-4674-907d-7742b8e3c449"/>
+			<Metadata name="InformationRegister.ТелеграмТаймеры.Resource.Бот" id="9429233a-ed19-4173-9d65-abec4fe9f9bd"/>
+			<Metadata name="InformationRegister.ТелеграмТаймеры.Resource.ЗначениеУсловия" id="bf0bda25-d0ed-4751-8803-696d031e8275"/>
+			<Metadata name="InformationRegister.ТелеграмТаймеры.Resource.ВходящееОбновлениеXML" id="ec37b298-f1ba-4e34-9acd-01a6d41fb014"/>
+			<Metadata name="InformationRegister.ТелеграмТаймеры.Resource.ДатаСрабатывания" id="fb059ae4-71bc-444e-8257-dc10ed12961b"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ТелеграмТаймеры.Form.ФормаЗаписи" id="5640dddb-6b3d-471e-97fd-71854ab62eed" configVersion="f557b0ace11cf146864192c7dc65138200000000"/>
+		<Metadata name="InformationRegister.ТелеграмТаймеры.Form.ФормаЗаписи.Form" id="5640dddb-6b3d-471e-97fd-71854ab62eed.0" configVersion="d93e2386db0ead42913f374b0d5d958700000000"/>
+		<Metadata name="InformationRegister.ТелеграмТаймеры.Form.ФормаСписка" id="73e7434c-8cab-4940-b578-7d368cde4360" configVersion="71f3bbaae94e3040813482c3c90dfda800000000"/>
+		<Metadata name="InformationRegister.ТелеграмТаймеры.Form.ФормаСписка.Form" id="73e7434c-8cab-4940-b578-7d368cde4360.0" configVersion="d9dec57567eb6e4980818cdfd2fa01c500000000"/>
+		<Metadata name="InformationRegister.ТелеграмТаймеры.Help" id="3d5f2d7e-5f1d-47c7-b863-0e91ac9b8b96.0" configVersion="f8bc922e71dacf4eb253132c0f66eda200000000"/>
+		<Metadata name="InformationRegister.ТелеграмТаймеры.ManagerModule" id="3d5f2d7e-5f1d-47c7-b863-0e91ac9b8b96.2" configVersion="05283dc834de074b9221f30d9fea45d700000000"/>
+		<Metadata name="InformationRegister.ТелеграмЭмодзи" id="a147d9c5-29b4-413f-ac68-1a9233c84809" configVersion="812ba0b333b76043b1213ac0645b429500000000">
+			<Metadata name="InformationRegister.ТелеграмЭмодзи.Dimension.Ключ" id="063dc6f9-23d9-4006-9627-242f1b78c519"/>
+			<Metadata name="InformationRegister.ТелеграмЭмодзи.Resource.Вывод" id="863d75c4-7c64-40a5-8c3d-e4f00388ed11"/>
+			<Metadata name="InformationRegister.ТелеграмЭмодзи.Resource.Псевдонимы" id="a6b7fce4-39df-4735-ba9e-350d71f41b69"/>
+			<Metadata name="InformationRegister.ТелеграмЭмодзи.Resource.Наименование" id="cea95987-c0e4-41d3-a09c-027870249d56"/>
+			<Metadata name="InformationRegister.ТелеграмЭмодзи.Resource.АльфаКод" id="d2333e79-6910-4526-91cc-fdd9582eb53c"/>
+			<Metadata name="InformationRegister.ТелеграмЭмодзи.Resource.Utf8" id="deb791e9-c344-4aef-b99b-bef60c5a8c51"/>
+			<Metadata name="InformationRegister.ТелеграмЭмодзи.Resource.Hex" id="e6f2d2ff-2a8f-4c3a-ad1f-ad25e272e8bf"/>
+			<Metadata name="InformationRegister.ТелеграмЭмодзи.Resource.Bytes" id="f4d0546f-dcae-4cd8-a7c2-acf37373f55d"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ТелеграмЭмодзи.Form.ФормаЗаписи" id="013a9e67-06fb-4e23-832b-3fcf6fcae6e1" configVersion="e72299819c1b6a4ca02257bd06a4658a00000000"/>
+		<Metadata name="InformationRegister.ТелеграмЭмодзи.Form.ФормаЗаписи.Form" id="013a9e67-06fb-4e23-832b-3fcf6fcae6e1.0" configVersion="a4b0177617423f43824aa3304636301b00000000"/>
+		<Metadata name="InformationRegister.ТелеграмЭмодзи.Form.ФормаСписка" id="ac3fa11f-77fc-469e-a691-c0feb6abfbcd" configVersion="10561811aee91d4b8bff1e44b74712d300000000"/>
+		<Metadata name="InformationRegister.ТелеграмЭмодзи.Form.ФормаСписка.Form" id="ac3fa11f-77fc-469e-a691-c0feb6abfbcd.0" configVersion="1c84193e1c33d94ba286caf2bd9f773500000000"/>
+		<Metadata name="InformationRegister.ТелеграмЭмодзи.Help" id="a147d9c5-29b4-413f-ac68-1a9233c84809.0" configVersion="0a5439d7f301c343bb2746c38bc9e62500000000"/>
+		<Metadata name="InformationRegister.ТелеграмЭмодзи.ManagerModule" id="a147d9c5-29b4-413f-ac68-1a9233c84809.2" configVersion="8bd704604fd7ee489e793b478b77882e00000000"/>
+		<Metadata name="InformationRegister.ТелеграмЭмодзи.RecordSetModule" id="a147d9c5-29b4-413f-ac68-1a9233c84809.1" configVersion="88b9b3710bdc3f4b8b906a8d4c16a0fa00000000"/>
+		<Metadata name="InformationRegister.ТелеграмЭмодзи.Template.atlas_htm" id="0b499016-9fdc-4805-a73c-aa4929bd7f44" configVersion="764943ce8a162e4a894dad990fdb4c7c00000000"/>
+		<Metadata name="InformationRegister.ТелеграмЭмодзи.Template.atlas_htm.Template" id="0b499016-9fdc-4805-a73c-aa4929bd7f44.0" configVersion="ec647a42ae093247b3b6f916348c17f000000000"/>
+		<Metadata name="InformationRegister.ТелеграмЭмодзи.Template.emj_png_htm" id="f8990518-15b1-4b50-b7f6-b558207c353f" configVersion="a6cc48548e736848ad741b453178b67f00000000"/>
+		<Metadata name="InformationRegister.ТелеграмЭмодзи.Template.emj_png_htm.Template" id="f8990518-15b1-4b50-b7f6-b558207c353f.0" configVersion="a8d5dd9cfbaa3c4c9a757eb4fec7170400000000"/>
+		<Metadata name="InformationRegister.ШахматкаБотыЖК" id="a343be83-598c-47b2-b2aa-26e2367d2a08" configVersion="3fc3451fb48bd6479d4cb6697fa8326200000000">
+			<Metadata name="InformationRegister.ШахматкаБотыЖК.Dimension.РольБота" id="0f5130d1-a3f3-41dc-a77b-665154abab9f"/>
+			<Metadata name="InformationRegister.ШахматкаБотыЖК.Dimension.ПроектЖК" id="a52832fc-2ce6-4df8-b553-9416d6c96f50"/>
+			<Metadata name="InformationRegister.ШахматкаБотыЖК.Dimension.БотыЖК" id="b3053bf8-224e-42f0-96d2-c874a91a281e"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ШахматкаБотыЖК.Form.ФормаЗаписи" id="2865239a-bc20-4495-828b-8110157a0d86" configVersion="f5c8db06b5011d4b9701abf6b22b23aa00000000"/>
+		<Metadata name="InformationRegister.ШахматкаБотыЖК.Form.ФормаЗаписи.Form" id="2865239a-bc20-4495-828b-8110157a0d86.0" configVersion="5df6cca115ed2e459775cb15f2a5ffc700000000"/>
+		<Metadata name="InformationRegister.ШахматкаБотыЖК.Form.ФормаСписка" id="a535c61b-7f90-4882-839d-a76a8f3fc2c9" configVersion="34213022981a944b822db4a3bfc5d62100000000"/>
+		<Metadata name="InformationRegister.ШахматкаБотыЖК.Form.ФормаСписка.Form" id="a535c61b-7f90-4882-839d-a76a8f3fc2c9.0" configVersion="93ad2482f75b8b47ac563c6c4357ac3400000000"/>
+		<Metadata name="InformationRegister.ШахматкаЧатыИИхУчастники" id="89a99890-fe35-4341-9742-523090e86091" configVersion="c122b246f1e8604bb4cfcb369b56d22600000000">
+			<Metadata name="InformationRegister.ШахматкаЧатыИИхУчастники.Dimension.IDПользователя" id="24debc03-1d1e-4cd9-b448-9c0249f9a5bc"/>
+			<Metadata name="InformationRegister.ШахматкаЧатыИИхУчастники.Dimension.IDГруппы" id="8a122578-79f2-4b49-a8ff-fa5e96da816f"/>
+			<Metadata name="InformationRegister.ШахматкаЧатыИИхУчастники.Dimension.ПроектЖК" id="a367552f-d79e-4456-ab62-c4669fc1e518"/>
+			<Metadata name="InformationRegister.ШахматкаЧатыИИхУчастники.Dimension.АдминЭтойГруппы" id="d8b8beb5-a8d7-4617-bf79-ecf332f45c3c"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ШахматкаЧатыИИхУчастники.Form.ФормаЗаписи" id="816f09ea-3087-4d9f-986f-7516218d7bdb" configVersion="891d6a17e355d94190b37dae188f2c3000000000"/>
+		<Metadata name="InformationRegister.ШахматкаЧатыИИхУчастники.Form.ФормаЗаписи.Form" id="816f09ea-3087-4d9f-986f-7516218d7bdb.0" configVersion="6d4d8f5b74183e46a55b2d164b391e8200000000"/>
+		<Metadata name="InformationRegister.ШахматкаЧатыИИхУчастники.Form.ФормаСписка" id="a7340eb7-e630-41fc-9ea0-5ceb2c312249" configVersion="ca062ae1ddc7214392dba10237749cad00000000"/>
+		<Metadata name="InformationRegister.ШахматкаЧатыИИхУчастники.Form.ФормаСписка.Form" id="a7340eb7-e630-41fc-9ea0-5ceb2c312249.0" configVersion="4af5eadecd9c9646a0cea1fd722c9b3800000000"/>
+		<Metadata name="Language.Русский" id="31001843-57da-4f88-933e-3644d5c471b9" configVersion="0fcb1f27884d7a448ccd36f69207b45000000000"/>
+		<Metadata name="Role.ТелеграмАдминистратор_НеПереносить" id="0e7f3876-ec1f-4d4b-81c0-4ca92def1731" configVersion="dfb1b28c54b5d846bd7d908a34a3f3fe00000000"/>
+		<Metadata name="Role.ТелеграмАдминистратор_НеПереносить.Rights" id="0e7f3876-ec1f-4d4b-81c0-4ca92def1731.0" configVersion="c833b8d5da864843a538ae58058f04cc00000000"/>
+		<Metadata name="Role.ТелеграмПолныеПрава" id="09220316-124c-4a8e-a88b-cd73ae268457" configVersion="8bfa7c49c22cfc4a9ca76cb88953b10f00000000"/>
+		<Metadata name="Role.ТелеграмПолныеПрава.Rights" id="09220316-124c-4a8e-a88b-cd73ae268457.0" configVersion="25d108278acd644f8dedcf4c8edf348d00000000"/>
+		<Metadata name="Role.ТелеграмПросмотр" id="33f2752c-86b6-40d0-b6cd-5c7d09bb3515" configVersion="6b87d7f0e476894d93c141400ca54e4b00000000"/>
+		<Metadata name="Role.ТелеграмПросмотр.Rights" id="33f2752c-86b6-40d0-b6cd-5c7d09bb3515.0" configVersion="9aee7a933cba4048aa0aa2bc58c1abc400000000"/>
+		<Metadata name="ScheduledJob.ТелеграмОчисткаЖурнала" id="d1015d59-a1e8-434e-b041-f8f8a342414e" configVersion="e0621392661dd141b99ae2b36f57a59500000000"/>
+		<Metadata name="ScheduledJob.ТелеграмОчисткаЖурнала.Schedule" id="d1015d59-a1e8-434e-b041-f8f8a342414e.0" configVersion="272dcd39247b9d49a509cb7833d3dc3900000000"/>
+		<Metadata name="ScheduledJob.ТелеграмПолучениеОбновлений" id="4760712d-d48f-466d-b75f-870c5f2c36c6" configVersion="356e894d9040824296e7b270eb8415f400000000"/>
+		<Metadata name="ScheduledJob.ТелеграмТаймеры" id="6fdeb6ab-c88d-47de-acbc-59b8fd97bacb" configVersion="e26e5c1f5c245a46a7473beb6eee6b4000000000"/>
+		<Metadata name="ScheduledJob.ТелеграмТаймеры.Schedule" id="6fdeb6ab-c88d-47de-acbc-59b8fd97bacb.0" configVersion="3533cdb11ae94c44a758a61f17b979c200000000"/>
+		<Metadata name="Subsystem.ПоиграйСоМной" id="afb89f15-e3d8-4c7c-8095-dc85a28004b7" configVersion="a874be3f2b453d4eb2ca8afb5fa7d0be00000000"/>
+		<Metadata name="Subsystem.ПоиграйСоМной.Subsystem.КаменьНожницыБумага" id="1d3acc9d-e009-4228-b968-79956e327236" configVersion="5dd48bfc223aa840b1cc27fdd6f9d58c00000000"/>
+		<Metadata name="Subsystem.ПоиграйСоМной.Subsystem.Общие" id="06b8f8be-63c6-42cb-9fd4-07781e41235c" configVersion="3c05e6612640c04388f8e5d6de26627800000000"/>
+		<Metadata name="Subsystem.Телеграм" id="5f5efb1b-314c-4735-977c-debc0a68b574" configVersion="d228066cf6f20844a63456eb6d91983100000000"/>
+		<Metadata name="Subsystem.Телеграм.CommandInterface" id="5f5efb1b-314c-4735-977c-debc0a68b574.1" configVersion="1ef53967906a0f4d96ba957dda1c2fa600000000"/>
+		<Metadata name="Subsystem.Телеграм.Help" id="5f5efb1b-314c-4735-977c-debc0a68b574.0" configVersion="1ae5b05a56e48748af2d4503980d885700000000"/>
+		<Metadata name="Subsystem.Телеграм.Subsystem.Настройки" id="dd82bd40-85e7-494a-b955-5f287c4c3ba3" configVersion="b33ee6431da83f4ebc1bd882a3f1efc400000000"/>
+		<Metadata name="Subsystem.Телеграм.Subsystem.Настройки.CommandInterface" id="dd82bd40-85e7-494a-b955-5f287c4c3ba3.1" configVersion="af6d080eabeb9745b7347bdecebb6d0100000000"/>
+		<Metadata name="Subsystem.Телеграм.Subsystem.ПервыеШаги" id="214aebc3-1d92-4f7d-ad6b-7d9a350ecc1d" configVersion="0699f0c1bcddd146a25641ae215b5ae300000000"/>
+		<Metadata name="Subsystem.Телеграм.Subsystem.ПервыеШаги.CommandInterface" id="214aebc3-1d92-4f7d-ad6b-7d9a350ecc1d.1" configVersion="c5e282d48b9aa94c986b13cfed137f1a00000000"/>
+		<Metadata name="Subsystem.Телеграм.Subsystem.Списки" id="f5e7db0c-bb37-478e-86a9-74f793f51a0d" configVersion="bc7e63fa8fc06b4b9912338cf871c04300000000"/>
+		<Metadata name="Subsystem.Шахматка" id="5e5c72d1-796d-4837-82c5-08e8e4bdb064" configVersion="d00a533becd7804ebedae194ebea92fe00000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

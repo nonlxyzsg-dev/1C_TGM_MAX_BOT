@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<Table name="Фразы" id="7">
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>1/0:16b6a7e2-1bde-4a57-bb7e-8fbccf9f9e76</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ФразыКонтекстноеМеню" id="8"/>
+			<AutoCommandBar name="ФразыКоманднаяПанель" id="9"/>
+			<ExtendedTooltip name="ФразыРасширеннаяПодсказка" id="10"/>
+			<SearchStringAddition name="ФразыСтрокаПоиска" id="11">
+				<AdditionSource>
+					<Item>Фразы</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ФразыСтрокаПоискаКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="ФразыСтрокаПоискаРасширеннаяПодсказка" id="13"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ФразыСостояниеПросмотра" id="14">
+				<AdditionSource>
+					<Item>Фразы</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ФразыСостояниеПросмотраКонтекстноеМеню" id="15"/>
+				<ExtendedTooltip name="ФразыСостояниеПросмотраРасширеннаяПодсказка" id="16"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ФразыУправлениеПоиском" id="17">
+				<AdditionSource>
+					<Item>Фразы</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ФразыУправлениеПоискомКонтекстноеМеню" id="18"/>
+				<ExtendedTooltip name="ФразыУправлениеПоискомРасширеннаяПодсказка" id="19"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ФразыНомерСтроки" id="20">
+					<DataPath>1/0:16b6a7e2-1bde-4a57-bb7e-8fbccf9f9e76/-2</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ФразыНомерСтрокиКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ФразыНомерСтрокиРасширеннаяПодсказка" id="22"/>
+				</LabelField>
+				<InputField name="ФразыТипСобытия" id="23">
+					<DataPath>1/0:16b6a7e2-1bde-4a57-bb7e-8fbccf9f9e76/0:edd8d078-5451-44c4-a040-dc47f773d321</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ФразыТипСобытияКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ФразыТипСобытияРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<InputField name="ФразыФраза" id="26">
+					<DataPath>1/0:16b6a7e2-1bde-4a57-bb7e-8fbccf9f9e76/0:694ff269-4930-4991-88c4-3b6986913c3b</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ФразыФразаКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ФразыФразаРасширеннаяПодсказка" id="28"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ПоиграйСоМнойИгры</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

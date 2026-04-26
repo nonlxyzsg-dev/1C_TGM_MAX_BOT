@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="НазваниеПроектаЖК" id="7">
+			<DataPath>Объект.НазваниеПроектаЖК</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НазваниеПроектаЖККонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="НазваниеПроектаЖКРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="ДомПроектаЖК" id="62">
+			<DataPath>Объект.Owner</DataPath>
+			<ContextMenu name="ДомПроектаЖККонтекстноеМеню" id="63"/>
+			<ExtendedTooltip name="ДомПроектаЖКРасширеннаяПодсказка" id="64"/>
+		</InputField>
+		<InputField name="Улица" id="10">
+			<DataPath>Объект.Улица</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="УлицаКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="УлицаРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="НомерДома" id="16">
+			<DataPath>Объект.НомерДома</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НомерДомаКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="НомерДомаРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="Очередь" id="13">
+			<DataPath>Объект.Очередь</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОчередьКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ОчередьРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="НомерКорпуса" id="19">
+			<DataPath>Объект.НомерКорпуса</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НомерКорпусаКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="НомерКорпусаРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<InputField name="НомерПодъезда" id="22">
+			<DataPath>Объект.НомерПодъезда</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НомерПодъездаКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="НомерПодъездаРасширеннаяПодсказка" id="24"/>
+		</InputField>
+		<InputField name="Этаж" id="25">
+			<DataPath>Объект.Этаж</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ЭтажКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="ЭтажРасширеннаяПодсказка" id="27"/>
+		</InputField>
+		<InputField name="НомерКвартиры" id="28">
+			<DataPath>Объект.НомерКвартиры</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НомерКвартирыКонтекстноеМеню" id="29"/>
+			<ExtendedTooltip name="НомерКвартирыРасширеннаяПодсказка" id="30"/>
+		</InputField>
+		<InputField name="НомерКвартирыНаПлощадке" id="31">
+			<DataPath>Объект.НомерКвартирыНаПлощадке</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НомерКвартирыНаПлощадкеКонтекстноеМеню" id="32"/>
+			<ExtendedTooltip name="НомерКвартирыНаПлощадкеРасширеннаяПодсказка" id="33"/>
+		</InputField>
+		<Table name="Жильцы" id="34">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Жильцы</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ЖильцыКонтекстноеМеню" id="35"/>
+			<AutoCommandBar name="ЖильцыКоманднаяПанель" id="36"/>
+			<ExtendedTooltip name="ЖильцыРасширеннаяПодсказка" id="37"/>
+			<SearchStringAddition name="ЖильцыСтрокаПоиска" id="38">
+				<AdditionSource>
+					<Item>Жильцы</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЖильцыСтрокаПоискаКонтекстноеМеню" id="39"/>
+				<ExtendedTooltip name="ЖильцыСтрокаПоискаРасширеннаяПодсказка" id="40"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ЖильцыСостояниеПросмотра" id="41">
+				<AdditionSource>
+					<Item>Жильцы</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЖильцыСостояниеПросмотраКонтекстноеМеню" id="42"/>
+				<ExtendedTooltip name="ЖильцыСостояниеПросмотраРасширеннаяПодсказка" id="43"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ЖильцыУправлениеПоиском" id="44">
+				<AdditionSource>
+					<Item>Жильцы</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ЖильцыУправлениеПоискомКонтекстноеМеню" id="45"/>
+				<ExtendedTooltip name="ЖильцыУправлениеПоискомРасширеннаяПодсказка" id="46"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ЖильцыНомерСтроки" id="47">
+					<DataPath>Объект.Жильцы.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЖильцыНомерСтрокиКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="ЖильцыНомерСтрокиРасширеннаяПодсказка" id="49"/>
+				</LabelField>
+				<InputField name="ЖильцыIDЧатаТелеграм" id="50">
+					<DataPath>Объект.Жильцы.IDЧатаТелеграм</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЖильцыIDЧатаТелеграмКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="ЖильцыIDЧатаТелеграмРасширеннаяПодсказка" id="52"/>
+				</InputField>
+				<InputField name="ЖильцыФИОКакОбращаться" id="53">
+					<DataPath>Объект.Жильцы.ФИОКакОбращаться</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЖильцыФИОКакОбращатьсяКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="ЖильцыФИОКакОбращатьсяРасширеннаяПодсказка" id="55"/>
+				</InputField>
+				<InputField name="ЖильцыТипЖильца" id="56">
+					<DataPath>Объект.Жильцы.ТипЖильца</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЖильцыТипЖильцаКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="ЖильцыТипЖильцаРасширеннаяПодсказка" id="58"/>
+				</InputField>
+				<CheckBoxField name="ЖильцыСкрыватьИнфуОЖильце" id="59">
+					<DataPath>Объект.Жильцы.СкрыватьИнфуОЖильце</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЖильцыСкрыватьИнфуОЖильцеКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="ЖильцыСкрыватьИнфуОЖильцеРасширеннаяПодсказка" id="61"/>
+				</CheckBoxField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ШахматкаКвартиры</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

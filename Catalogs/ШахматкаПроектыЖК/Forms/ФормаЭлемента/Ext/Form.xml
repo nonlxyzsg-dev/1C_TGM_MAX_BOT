@@ -1,0 +1,435 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="СервисныйБот" id="7">
+			<DataPath>Объект.СервисныйБот</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="СервисныйБотКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="СервисныйБотРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="БотМодератор" id="10">
+			<DataPath>Объект.БотМодератор</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="БотМодераторКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="БотМодераторРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="Верификатор" id="13">
+			<DataPath>Объект.Верификатор</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ВерификаторКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ВерификаторРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<Pages name="Страницы" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="17"/>
+			<ChildItems>
+				<Page name="ГруппаЧатГруппыПроектаЖК" id="51">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Чат группы проекта ЖК</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаЧатГруппыПроектаЖКРасширеннаяПодсказка" id="52"/>
+					<ChildItems>
+						<Table name="ЧатГруппыПроектаЖК" id="53">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ЧатГруппыПроектаЖК</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ЧатГруппыПроектаЖККонтекстноеМеню" id="54"/>
+							<AutoCommandBar name="ЧатГруппыПроектаЖККоманднаяПанель" id="55"/>
+							<ExtendedTooltip name="ЧатГруппыПроектаЖКРасширеннаяПодсказка" id="56"/>
+							<SearchStringAddition name="ЧатГруппыПроектаЖКСтрокаПоиска" id="57">
+								<AdditionSource>
+									<Item>ЧатГруппыПроектаЖК</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЧатГруппыПроектаЖКСтрокаПоискаКонтекстноеМеню" id="58"/>
+								<ExtendedTooltip name="ЧатГруппыПроектаЖКСтрокаПоискаРасширеннаяПодсказка" id="59"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ЧатГруппыПроектаЖКСостояниеПросмотра" id="60">
+								<AdditionSource>
+									<Item>ЧатГруппыПроектаЖК</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЧатГруппыПроектаЖКСостояниеПросмотраКонтекстноеМеню" id="61"/>
+								<ExtendedTooltip name="ЧатГруппыПроектаЖКСостояниеПросмотраРасширеннаяПодсказка" id="62"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ЧатГруппыПроектаЖКУправлениеПоиском" id="63">
+								<AdditionSource>
+									<Item>ЧатГруппыПроектаЖК</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ЧатГруппыПроектаЖКУправлениеПоискомКонтекстноеМеню" id="64"/>
+								<ExtendedTooltip name="ЧатГруппыПроектаЖКУправлениеПоискомРасширеннаяПодсказка" id="65"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ЧатГруппыПроектаЖКНомерСтроки" id="66">
+									<DataPath>Объект.ЧатГруппыПроектаЖК.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЧатГруппыПроектаЖКНомерСтрокиКонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="ЧатГруппыПроектаЖКНомерСтрокиРасширеннаяПодсказка" id="68"/>
+								</LabelField>
+								<InputField name="ЧатГруппыПроектаЖКГруппа" id="69">
+									<DataPath>Объект.ЧатГруппыПроектаЖК.Группа</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЧатГруппыПроектаЖКГруппаКонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="ЧатГруппыПроектаЖКГруппаРасширеннаяПодсказка" id="71"/>
+								</InputField>
+								<InputField name="ЧатГруппыПроектаЖКПредставлениеГруппы" id="93">
+									<DataPath>Объект.ЧатГруппыПроектаЖК.ПредставлениеГруппы</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЧатГруппыПроектаЖКПредставлениеГруппыКонтекстноеМеню" id="94"/>
+									<ExtendedTooltip name="ЧатГруппыПроектаЖКПредставлениеГруппыРасширеннаяПодсказка" id="95"/>
+								</InputField>
+								<InputField name="ЧатГруппыПроектаЖКСсылкаНаГруппу" id="72">
+									<DataPath>Объект.ЧатГруппыПроектаЖК.СсылкаНаГруппу</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЧатГруппыПроектаЖКСсылкаНаГруппуКонтекстноеМеню" id="73"/>
+									<ExtendedTooltip name="ЧатГруппыПроектаЖКСсылкаНаГруппуРасширеннаяПодсказка" id="74"/>
+								</InputField>
+								<InputField name="ЧатГруппыПроектаЖКДоступ" id="75">
+									<DataPath>Объект.ЧатГруппыПроектаЖК.Доступ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЧатГруппыПроектаЖКДоступКонтекстноеМеню" id="76"/>
+									<ExtendedTooltip name="ЧатГруппыПроектаЖКДоступРасширеннаяПодсказка" id="77"/>
+								</InputField>
+								<CheckBoxField name="ЧатГруппыПроектаЖКБотПодтверждаетЗаявки" id="78">
+									<DataPath>Объект.ЧатГруппыПроектаЖК.БотПодтверждаетЗаявки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЧатГруппыПроектаЖКБотПодтверждаетЗаявкиКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="ЧатГруппыПроектаЖКБотПодтверждаетЗаявкиРасширеннаяПодсказка" id="80"/>
+								</CheckBoxField>
+								<CheckBoxField name="ЧатГруппыПроектаЖКБотУведомляетОЗаявке" id="81">
+									<DataPath>Объект.ЧатГруппыПроектаЖК.БотУведомляетОЗаявке</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЧатГруппыПроектаЖКБотУведомляетОЗаявкеКонтекстноеМеню" id="82"/>
+									<ExtendedTooltip name="ЧатГруппыПроектаЖКБотУведомляетОЗаявкеРасширеннаяПодсказка" id="83"/>
+								</CheckBoxField>
+								<InputField name="ЧатГруппыПроектаЖККогоУведомлять" id="84">
+									<DataPath>Объект.ЧатГруппыПроектаЖК.КогоУведомлять</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЧатГруппыПроектаЖККогоУведомлятьКонтекстноеМеню" id="85"/>
+									<ExtendedTooltip name="ЧатГруппыПроектаЖККогоУведомлятьРасширеннаяПодсказка" id="86"/>
+								</InputField>
+								<CheckBoxField name="ЧатГруппыПроектаЖКПриветСообщение" id="87">
+									<DataPath>Объект.ЧатГруппыПроектаЖК.ПриветСообщение</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЧатГруппыПроектаЖКПриветСообщениеКонтекстноеМеню" id="88"/>
+									<ExtendedTooltip name="ЧатГруппыПроектаЖКПриветСообщениеРасширеннаяПодсказка" id="89"/>
+								</CheckBoxField>
+								<InputField name="ЧатГруппыПроектаЖКПриветСообщениТекст" id="90">
+									<DataPath>Объект.ЧатГруппыПроектаЖК.ПриветСообщениТекст</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<MultiLine>false</MultiLine>
+									<ContextMenu name="ЧатГруппыПроектаЖКПриветСообщениТекстКонтекстноеМеню" id="91"/>
+									<ExtendedTooltip name="ЧатГруппыПроектаЖКПриветСообщениТекстРасширеннаяПодсказка" id="92"/>
+								</InputField>
+								<InputField name="ЧатГруппыПроектаЖКПриветСообщениеИд" id="96">
+									<DataPath>Объект.ЧатГруппыПроектаЖК.ПриветСообщениеИд</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЧатГруппыПроектаЖКПриветСообщениеИдКонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="ЧатГруппыПроектаЖКПриветСообщениеИдРасширеннаяПодсказка" id="98"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаДомаПроекта" id="18">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дома проекта</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаДомаПроектаРасширеннаяПодсказка" id="19"/>
+					<ChildItems>
+						<Table name="ДомаПроекта" id="20">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ДомаПроекта</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДомаПроектаКонтекстноеМеню" id="21"/>
+							<AutoCommandBar name="ДомаПроектаКоманднаяПанель" id="22"/>
+							<ExtendedTooltip name="ДомаПроектаРасширеннаяПодсказка" id="23"/>
+							<SearchStringAddition name="ДомаПроектаСтрокаПоиска" id="24">
+								<AdditionSource>
+									<Item>ДомаПроекта</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДомаПроектаСтрокаПоискаКонтекстноеМеню" id="25"/>
+								<ExtendedTooltip name="ДомаПроектаСтрокаПоискаРасширеннаяПодсказка" id="26"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДомаПроектаСостояниеПросмотра" id="27">
+								<AdditionSource>
+									<Item>ДомаПроекта</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДомаПроектаСостояниеПросмотраКонтекстноеМеню" id="28"/>
+								<ExtendedTooltip name="ДомаПроектаСостояниеПросмотраРасширеннаяПодсказка" id="29"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДомаПроектаУправлениеПоиском" id="30">
+								<AdditionSource>
+									<Item>ДомаПроекта</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДомаПроектаУправлениеПоискомКонтекстноеМеню" id="31"/>
+								<ExtendedTooltip name="ДомаПроектаУправлениеПоискомРасширеннаяПодсказка" id="32"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ДомаПроектаНомерСтроки" id="33">
+									<DataPath>Объект.ДомаПроекта.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДомаПроектаНомерСтрокиКонтекстноеМеню" id="34"/>
+									<ExtendedTooltip name="ДомаПроектаНомерСтрокиРасширеннаяПодсказка" id="35"/>
+								</LabelField>
+								<InputField name="ДомаПроектаОчередь" id="36">
+									<DataPath>Объект.ДомаПроекта.Очередь</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДомаПроектаОчередьКонтекстноеМеню" id="37"/>
+									<ExtendedTooltip name="ДомаПроектаОчередьРасширеннаяПодсказка" id="38"/>
+								</InputField>
+								<InputField name="ДомаПроектаНазваниеУлицы" id="39">
+									<DataPath>Объект.ДомаПроекта.НазваниеУлицы</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДомаПроектаНазваниеУлицыКонтекстноеМеню" id="40"/>
+									<ExtendedTooltip name="ДомаПроектаНазваниеУлицыРасширеннаяПодсказка" id="41"/>
+								</InputField>
+								<InputField name="ДомаПроектаДом" id="42">
+									<DataPath>Объект.ДомаПроекта.Дом</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДомаПроектаДомКонтекстноеМеню" id="43"/>
+									<ExtendedTooltip name="ДомаПроектаДомРасширеннаяПодсказка" id="44"/>
+								</InputField>
+								<InputField name="ДомаПроектаКоличествоПодъездов" id="45">
+									<DataPath>Объект.ДомаПроекта.КоличествоПодъездов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДомаПроектаКоличествоПодъездовКонтекстноеМеню" id="46"/>
+									<ExtendedTooltip name="ДомаПроектаКоличествоПодъездовРасширеннаяПодсказка" id="47"/>
+								</InputField>
+								<CheckBoxField name="ДомаПроектаДомСдан" id="48">
+									<DataPath>Объект.ДомаПроекта.ДомСдан</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ДомаПроектаДомСданКонтекстноеМеню" id="49"/>
+									<ExtendedTooltip name="ДомаПроектаДомСданРасширеннаяПодсказка" id="50"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаВерифицированныеУчастники" id="99">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа верифицированные участники</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа верифицированные участники</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаВерифицированныеУчастникиРасширеннаяПодсказка" id="100"/>
+					<ChildItems>
+						<Table name="ВерифицированныеУчастники" id="101">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ВерифицированныеУчастники</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ВерифицированныеУчастникиКонтекстноеМеню" id="102"/>
+							<AutoCommandBar name="ВерифицированныеУчастникиКоманднаяПанель" id="103"/>
+							<ExtendedTooltip name="ВерифицированныеУчастникиРасширеннаяПодсказка" id="104"/>
+							<SearchStringAddition name="ВерифицированныеУчастникиСтрокаПоиска" id="105">
+								<AdditionSource>
+									<Item>ВерифицированныеУчастники</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВерифицированныеУчастникиСтрокаПоискаКонтекстноеМеню" id="106"/>
+								<ExtendedTooltip name="ВерифицированныеУчастникиСтрокаПоискаРасширеннаяПодсказка" id="107"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ВерифицированныеУчастникиСостояниеПросмотра" id="108">
+								<AdditionSource>
+									<Item>ВерифицированныеУчастники</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВерифицированныеУчастникиСостояниеПросмотраКонтекстноеМеню" id="109"/>
+								<ExtendedTooltip name="ВерифицированныеУчастникиСостояниеПросмотраРасширеннаяПодсказка" id="110"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ВерифицированныеУчастникиУправлениеПоиском" id="111">
+								<AdditionSource>
+									<Item>ВерифицированныеУчастники</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ВерифицированныеУчастникиУправлениеПоискомКонтекстноеМеню" id="112"/>
+								<ExtendedTooltip name="ВерифицированныеУчастникиУправлениеПоискомРасширеннаяПодсказка" id="113"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ВерифицированныеУчастники1НомерСтроки" id="114">
+									<DataPath>Объект.ВерифицированныеУчастники.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВерифицированныеУчастники1НомерСтрокиКонтекстноеМеню" id="115"/>
+									<ExtendedTooltip name="ВерифицированныеУчастники1НомерСтрокиРасширеннаяПодсказка" id="116"/>
+								</LabelField>
+								<InputField name="ВерифицированныеУчастники1ЖилецЖК" id="117">
+									<DataPath>Объект.ВерифицированныеУчастники.ЖилецЖК</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВерифицированныеУчастники1ЖилецЖККонтекстноеМеню" id="118"/>
+									<ExtendedTooltip name="ВерифицированныеУчастники1ЖилецЖКРасширеннаяПодсказка" id="119"/>
+								</InputField>
+								<InputField name="ВерифицированныеУчастники1ТипУчастника" id="120">
+									<DataPath>Объект.ВерифицированныеУчастники.ТипУчастника</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВерифицированныеУчастники1ТипУчастникаКонтекстноеМеню" id="121"/>
+									<ExtendedTooltip name="ВерифицированныеУчастники1ТипУчастникаРасширеннаяПодсказка" id="122"/>
+								</InputField>
+								<CheckBoxField name="ВерифицированныеУчастники1РежимАнонимности" id="123">
+									<DataPath>Объект.ВерифицированныеУчастники.РежимАнонимности</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ВерифицированныеУчастники1РежимАнонимностиКонтекстноеМеню" id="124"/>
+									<ExtendedTooltip name="ВерифицированныеУчастники1РежимАнонимностиРасширеннаяПодсказка" id="125"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаВерификаторыПоДомам" id="126">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа верификаторы по домам</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа верификаторы по домам</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаВерификаторыПоДомамРасширеннаяПодсказка" id="127"/>
+					<ChildItems>
+						<Table name="ВерификаторыПоДомам" id="128">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ВерификаторыПоДомам</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ВерификаторыПоДомамКонтекстноеМеню" id="129"/>
+							<AutoCommandBar name="ВерификаторыПоДомамКоманднаяПанель" id="130"/>
+							<ExtendedTooltip name="ВерификаторыПоДомамРасширеннаяПодсказка" id="131"/>
+							<SearchStringAddition name="ВерификаторыПоДомамСтрокаПоиска" id="132">
+								<AdditionSource>
+									<Item>ВерификаторыПоДомам</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВерификаторыПоДомамСтрокаПоискаКонтекстноеМеню" id="133"/>
+								<ExtendedTooltip name="ВерификаторыПоДомамСтрокаПоискаРасширеннаяПодсказка" id="134"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ВерификаторыПоДомамСостояниеПросмотра" id="135">
+								<AdditionSource>
+									<Item>ВерификаторыПоДомам</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВерификаторыПоДомамСостояниеПросмотраКонтекстноеМеню" id="136"/>
+								<ExtendedTooltip name="ВерификаторыПоДомамСостояниеПросмотраРасширеннаяПодсказка" id="137"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ВерификаторыПоДомамУправлениеПоиском" id="138">
+								<AdditionSource>
+									<Item>ВерификаторыПоДомам</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ВерификаторыПоДомамУправлениеПоискомКонтекстноеМеню" id="139"/>
+								<ExtendedTooltip name="ВерификаторыПоДомамУправлениеПоискомРасширеннаяПодсказка" id="140"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ВерификаторыПоДомам1НомерСтроки" id="141">
+									<DataPath>Объект.ВерификаторыПоДомам.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВерификаторыПоДомам1НомерСтрокиКонтекстноеМеню" id="142"/>
+									<ExtendedTooltip name="ВерификаторыПоДомам1НомерСтрокиРасширеннаяПодсказка" id="143"/>
+								</LabelField>
+								<InputField name="ВерификаторыПоДомам1НомерОчереди" id="144">
+									<DataPath>Объект.ВерификаторыПоДомам.НомерОчереди</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВерификаторыПоДомам1НомерОчередиКонтекстноеМеню" id="145"/>
+									<ExtendedTooltip name="ВерификаторыПоДомам1НомерОчередиРасширеннаяПодсказка" id="146"/>
+								</InputField>
+								<InputField name="ВерификаторыПоДомам1Улица" id="147">
+									<DataPath>Объект.ВерификаторыПоДомам.Улица</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВерификаторыПоДомам1УлицаКонтекстноеМеню" id="148"/>
+									<ExtendedTooltip name="ВерификаторыПоДомам1УлицаРасширеннаяПодсказка" id="149"/>
+								</InputField>
+								<InputField name="ВерификаторыПоДомам1НомерДома" id="150">
+									<DataPath>Объект.ВерификаторыПоДомам.НомерДома</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВерификаторыПоДомам1НомерДомаКонтекстноеМеню" id="151"/>
+									<ExtendedTooltip name="ВерификаторыПоДомам1НомерДомаРасширеннаяПодсказка" id="152"/>
+								</InputField>
+								<InputField name="ВерификаторыПоДомам1Корпус" id="153">
+									<DataPath>Объект.ВерификаторыПоДомам.Корпус</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВерификаторыПоДомам1КорпусКонтекстноеМеню" id="154"/>
+									<ExtendedTooltip name="ВерификаторыПоДомам1КорпусРасширеннаяПодсказка" id="155"/>
+								</InputField>
+								<InputField name="ВерификаторыПоДомам1ТипАдминистратора" id="156">
+									<DataPath>Объект.ВерификаторыПоДомам.ТипАдминистратора</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВерификаторыПоДомам1ТипАдминистратораКонтекстноеМеню" id="157"/>
+									<ExtendedTooltip name="ВерификаторыПоДомам1ТипАдминистратораРасширеннаяПодсказка" id="158"/>
+								</InputField>
+								<InputField name="ВерификаторыПоДомам1ПользовательТелеграм" id="159">
+									<DataPath>Объект.ВерификаторыПоДомам.ПользовательТелеграм</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВерификаторыПоДомам1ПользовательТелеграмКонтекстноеМеню" id="160"/>
+									<ExtendedTooltip name="ВерификаторыПоДомам1ПользовательТелеграмРасширеннаяПодсказка" id="161"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ШахматкаПроектыЖК</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

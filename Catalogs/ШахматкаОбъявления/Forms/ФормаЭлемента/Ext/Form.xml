@@ -1,0 +1,181 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<UsualGroup name="Группа4" id="71">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="72"/>
+			<ChildItems>
+				<InputField name="СтатусОбъявления" id="28">
+					<DataPath>Объект.СтатусОбъявления</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СтатусОбъявленияКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="СтатусОбъявленияРасширеннаяПодсказка" id="30"/>
+				</InputField>
+				<InputField name="ИдСообщенияОбъявления" id="50">
+					<DataPath>Объект.ИдСообщенияОбъявления</DataPath>
+					<ContextMenu name="ИдСообщенияОбъявленияКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="ИдСообщенияОбъявленияРасширеннаяПодсказка" id="52"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа1" id="73">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="74"/>
+			<ChildItems>
+				<InputField name="ПроектЖК" id="75">
+					<DataPath>Объект.ПроектЖК</DataPath>
+					<ContextMenu name="ПроектЖККонтекстноеМеню" id="76"/>
+					<ExtendedTooltip name="ПроектЖКРасширеннаяПодсказка" id="77"/>
+				</InputField>
+				<InputField name="АвторОбъявления" id="19">
+					<DataPath>Объект.АвторОбъявления</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="АвторОбъявленияКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="АвторОбъявленияРасширеннаяПодсказка" id="21"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа2" id="61">
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="62"/>
+			<ChildItems>
+				<InputField name="ТипОбъявления" id="13">
+					<DataPath>Объект.ТипОбъявления</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипОбъявленияКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ТипОбъявленияРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<InputField name="ДатаПодачиОбъявления" id="10">
+					<DataPath>Объект.ДатаПодачиОбъявления</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаПодачиОбъявленияКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ДатаПодачиОбъявленияРасширеннаяПодсказка" id="12"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа3" id="63" DisplayImportance="VeryLow">
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="64"/>
+			<ChildItems>
+				<InputField name="КатегорияОбъявления" id="16">
+					<DataPath>Объект.КатегорияОбъявления</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КатегорияОбъявленияКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="КатегорияОбъявленияРасширеннаяПодсказка" id="18"/>
+				</InputField>
+				<InputField name="ДатаЗакрытияОбъявления" id="68">
+					<DataPath>Объект.ДатаЗакрытияОбъявления</DataPath>
+					<ContextMenu name="ДатаЗакрытияОбъявленияКонтекстноеМеню" id="69"/>
+					<ExtendedTooltip name="ДатаЗакрытияОбъявленияРасширеннаяПодсказка" id="70"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Стоимость" id="53">
+			<DataPath>Объект.Стоимость</DataPath>
+			<ContextMenu name="СтоимостьКонтекстноеМеню" id="54"/>
+			<ExtendedTooltip name="СтоимостьРасширеннаяПодсказка" id="55"/>
+		</InputField>
+		<InputField name="КонтактДляСвязи" id="22">
+			<DataPath>Объект.КонтактДляСвязи</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КонтактДляСвязиКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="КонтактДляСвязиРасширеннаяПодсказка" id="24"/>
+		</InputField>
+		<InputField name="ТекстОбъявления" id="25">
+			<DataPath>Объект.ТекстОбъявления</DataPath>
+			<TitleLocation>Left</TitleLocation>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ТекстОбъявленияКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="ТекстОбъявленияРасширеннаяПодсказка" id="27"/>
+		</InputField>
+		<InputField name="СсылкаНаОбъявВКанале" id="65">
+			<DataPath>Объект.СсылкаНаОбъявВКанале</DataPath>
+			<ContextMenu name="СсылкаНаОбъявВКаналеКонтекстноеМеню" id="66"/>
+			<ExtendedTooltip name="СсылкаНаОбъявВКаналеРасширеннаяПодсказка" id="67"/>
+		</InputField>
+		<InputField name="ЗамечанияАдмина" id="56">
+			<DataPath>Объект.ЗамечанияАдмина</DataPath>
+			<ContextMenu name="ЗамечанияАдминаКонтекстноеМеню" id="57"/>
+			<ExtendedTooltip name="ЗамечанияАдминаРасширеннаяПодсказка" id="58"/>
+		</InputField>
+		<Table name="ПриложенныеФотографии" id="31">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.ПриложенныеФотографии</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ПриложенныеФотографииКонтекстноеМеню" id="32"/>
+			<AutoCommandBar name="ПриложенныеФотографииКоманднаяПанель" id="33"/>
+			<ExtendedTooltip name="ПриложенныеФотографииРасширеннаяПодсказка" id="34"/>
+			<SearchStringAddition name="ПриложенныеФотографииСтрокаПоиска" id="35">
+				<AdditionSource>
+					<Item>ПриложенныеФотографии</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПриложенныеФотографииСтрокаПоискаКонтекстноеМеню" id="36"/>
+				<ExtendedTooltip name="ПриложенныеФотографииСтрокаПоискаРасширеннаяПодсказка" id="37"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ПриложенныеФотографииСостояниеПросмотра" id="38">
+				<AdditionSource>
+					<Item>ПриложенныеФотографии</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПриложенныеФотографииСостояниеПросмотраКонтекстноеМеню" id="39"/>
+				<ExtendedTooltip name="ПриложенныеФотографииСостояниеПросмотраРасширеннаяПодсказка" id="40"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ПриложенныеФотографииУправлениеПоиском" id="41">
+				<AdditionSource>
+					<Item>ПриложенныеФотографии</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ПриложенныеФотографииУправлениеПоискомКонтекстноеМеню" id="42"/>
+				<ExtendedTooltip name="ПриложенныеФотографииУправлениеПоискомРасширеннаяПодсказка" id="43"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ПриложенныеФотографииНомерСтроки" id="44">
+					<DataPath>Объект.ПриложенныеФотографии.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПриложенныеФотографииНомерСтрокиКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ПриложенныеФотографииНомерСтрокиРасширеннаяПодсказка" id="46"/>
+				</LabelField>
+				<InputField name="ПриложенныеФотографииКодФотографииОбъявления" id="47">
+					<DataPath>Объект.ПриложенныеФотографии.КодФотографииОбъявления</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПриложенныеФотографииКодФотографииОбъявленияКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="ПриложенныеФотографииКодФотографииОбъявленияРасширеннаяПодсказка" id="49"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ШахматкаОбъявления</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

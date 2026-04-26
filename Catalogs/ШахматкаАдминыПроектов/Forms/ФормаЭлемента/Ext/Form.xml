@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="" id="-1"/>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="ПроектЖК" id="7">
+			<DataPath>Объект.ПроектЖК</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПроектЖККонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ПроектЖКРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<Table name="Администраторы" id="10">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Администраторы</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="АдминистраторыКонтекстноеМеню" id="11"/>
+			<AutoCommandBar name="АдминистраторыКоманднаяПанель" id="12"/>
+			<ExtendedTooltip name="АдминистраторыРасширеннаяПодсказка" id="13"/>
+			<SearchStringAddition name="АдминистраторыСтрокаПоиска" id="14">
+				<AdditionSource>
+					<Item>Администраторы</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="АдминистраторыСтрокаПоискаКонтекстноеМеню" id="15"/>
+				<ExtendedTooltip name="АдминистраторыСтрокаПоискаРасширеннаяПодсказка" id="16"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="АдминистраторыСостояниеПросмотра" id="17">
+				<AdditionSource>
+					<Item>Администраторы</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="АдминистраторыСостояниеПросмотраКонтекстноеМеню" id="18"/>
+				<ExtendedTooltip name="АдминистраторыСостояниеПросмотраРасширеннаяПодсказка" id="19"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="АдминистраторыУправлениеПоиском" id="20">
+				<AdditionSource>
+					<Item>Администраторы</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="АдминистраторыУправлениеПоискомКонтекстноеМеню" id="21"/>
+				<ExtendedTooltip name="АдминистраторыУправлениеПоискомРасширеннаяПодсказка" id="22"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="АдминистраторыНомерСтроки" id="23">
+					<DataPath>Объект.Администраторы.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="АдминистраторыНомерСтрокиКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="АдминистраторыНомерСтрокиРасширеннаяПодсказка" id="25"/>
+				</LabelField>
+				<InputField name="АдминистраторыНомерОчереди" id="26">
+					<DataPath>Объект.Администраторы.НомерОчереди</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="АдминистраторыНомерОчередиКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="АдминистраторыНомерОчередиРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="АдминистраторыУлица" id="29">
+					<DataPath>Объект.Администраторы.Улица</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="АдминистраторыУлицаКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="АдминистраторыУлицаРасширеннаяПодсказка" id="31"/>
+				</InputField>
+				<InputField name="АдминистраторыНомерДома" id="32">
+					<DataPath>Объект.Администраторы.НомерДома</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="АдминистраторыНомерДомаКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="АдминистраторыНомерДомаРасширеннаяПодсказка" id="34"/>
+				</InputField>
+				<InputField name="АдминистраторыКорпус" id="35">
+					<DataPath>Объект.Администраторы.Корпус</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="АдминистраторыКорпусКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="АдминистраторыКорпусРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<InputField name="АдминистраторыТипАдминистратора" id="38">
+					<DataPath>Объект.Администраторы.ТипАдминистратора</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="АдминистраторыТипАдминистратораКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="АдминистраторыТипАдминистратораРасширеннаяПодсказка" id="40"/>
+				</InputField>
+				<InputField name="АдминистраторыПользовательТелеграм" id="41">
+					<DataPath>Объект.Администраторы.ПользовательТелеграм</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="АдминистраторыПользовательТелеграмКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="АдминистраторыПользовательТелеграмРасширеннаяПодсказка" id="43"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ШахматкаАдминыПроектов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>
